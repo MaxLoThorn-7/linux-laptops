@@ -362,6 +362,15 @@ dict(slug="lenovo-thinkpad-x13",name="Lenovo ThinkPad X13 (Gen 1 Intel/AMD and G
    "\u201ci installed omarchy on thinkpad x13 gen1 with 8gb of ram. it's works great!\u201d"),
    ("ImL1s (@iml1s) on X, 2026-09-25 (Chinese, our translation)","https://x.com/iml1s/status/2103490886835515590",
    "Bought an X13 Gen 6 AMD and installed Omarchy; specs Ryzen AI 5 PRO 340 / 32 GB / 54.7 Wh. Under 1 kg, battery life feels about the same as his M4 Max MacBook Pro when out, and he calls it great value at 34k TWD. (paraphrased translation)")]),
+dict(slug="asus-vivobook-s",name="ASUS Vivobook S (x86 models: S 14 Intel Lunar Lake, S 15, S 16 M3607HA reports)",distro="Omarchy (version not stated by these owners)",overall="Works (sleep fix on S 14)",
+  wifi=U,suspend="Works after fix (S 14 Lunar Lake owner: a UGREEN USB-C hub was blocking deep sleep, among other things)",camera=U,audio=U,display=U,battery=U,
+  summary="The Vivobook S name covers several laptops, so treat this as a family page: check the exact model in each report. Three owners say they run Omarchy, and none of them state the version. One grabbed an ASUS Vivobook S 16 (model M3607HA), like $1100 CAD, with an AMD Ryzen 7 260, Radeon 780M, 32 GB RAM, a 1 TB SSD, a 16-inch 1920\u00d71200 display at 144 Hz and Realtek Wi-Fi 6; first boot was Omarchy, and they call it an absolute beast. They list Realtek Wi-Fi 6 in the specs but don't say how Wi-Fi behaves, so Wi-Fi stays unknown. An S 14 owner with Intel Lunar Lake says they fixed deep sleep after installing Omarchy; a UGREEN USB-C hub was preventing it, among other things. An S 15 owner says Omarchy works fine for them. Camera, audio, display, battery and Wi-Fi aren't described beyond that spec list, so they are unknown.",
+  reports=[("fawdchucker (@fawdchucker) on X, 2026-12-01","https://x.com/fawdchucker/status/2127772553402102181",
+   "\u201cI grabbed an ASUS Vivobook S 16 (model M3607HA) Like $1100 CAD / AMD Ryzen 7 260 / Radeon 780M / 32 GB RAM / 1 TB SSD / 16\" 1920\u00d71200 display at 144 Hz / Realtek Wi-Fi 6 / First boot was Omarchy, and it's an absolute beast.\u201d"),
+   ("Pedro Brown (@phsbrown) on X, 2026-11-30","https://x.com/phsbrown/status/2127359524843475316",
+   "\u201ci fixed deep sleep in my asus vivobook s14 with intel lunar lake after installing omarchy. turns out it was a ugreen usb-c hub that was preventing it among other things.\u201d"),
+   ("PARMJEET Mishra (@iamparmjeet) on X, 2026-11-27","https://x.com/iamparmjeet/status/2126345595480895979",
+   "\u201ci am using omarchy with asus vivobook s15 laptop. it works fine for me.\u201d (excerpt)")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}

@@ -134,5 +134,9 @@
  "lenovo-thinkpad-x13": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+x13+-x13s+-yoga&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadx13&toolid=10001&mkevt=1",
   "label": "Search used ThinkPad X13 listings on eBay"
+ },
+ "asus-vivobook-s": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=asus+vivobook+s+laptop&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=asusvivobooks&toolid=10001&mkevt=1",
+  "label": "Search used ASUS Vivobook S listings on eBay"
  }
 }
