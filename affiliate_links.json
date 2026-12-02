@@ -1,14 +1,138 @@
 {
- "lenovo-thinkpad-t480": {
-  "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+t480+-t480s&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=t480exact&toolid=10001&mkevt=1",
-  "label": "Search used ThinkPad T480 listings on eBay"
+ "lenovo-x9-15p": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=lenovo+x9-15p&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovox915p&toolid=10001&mkevt=1",
+  "label": "Search used Lenovo X9-15p listings on eBay"
+ },
+ "framework-13-amd": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=framework+laptop+13+amd&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=framework13amd&toolid=10001&mkevt=1",
+  "label": "Search used Framework Laptop 13 (AMD) listings on eBay"
+ },
+ "dell-xps-14-panther-lake": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=dell+xps+14+(2026,panther)&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=dellxps14pantherlake&toolid=10001&mkevt=1",
+  "label": "Search used Dell XPS 14 (2026, Panther Lake) listings on eBay"
+ },
+ "lenovo-thinkpad-t450": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+t450+-t450s&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadt450&toolid=10001&mkevt=1",
+  "label": "Search used ThinkPad T450 listings on eBay"
+ },
+ "macbook-pro-2015": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=macbook+pro+2015+intel&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=macbookpro2015&toolid=10001&mkevt=1",
+  "label": "Search used 2015 Intel MacBook Pro listings on eBay"
+ },
+ "asus-rog-strix-g15-g512lv": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=asus+rog+strix+g15+g512lv&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=asusrogstrixg15g512lv&toolid=10001&mkevt=1",
+  "label": "Search used ASUS ROG Strix G15 (G512LV) listings on eBay"
+ },
+ "lenovo-thinkpad-t14s-gen-3": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+t14s+gen+3&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadt14sgen3&toolid=10001&mkevt=1",
+  "label": "Search used ThinkPad T14s Gen 3 listings on eBay"
+ },
+ "lenovo-thinkpad-t14-gen-2-intel": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+t14+gen+2+-t14s+-amd+-ryzen&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadt14gen2intel&toolid=10001&mkevt=1",
+  "label": "Search used ThinkPad T14 Gen 2 (Intel) listings on eBay"
+ },
+ "asus-expertbook-b9": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=asus+expertbook+b9&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=asusexpertbookb9&toolid=10001&mkevt=1",
+  "label": "Search used ASUS ExpertBook B9 listings on eBay"
+ },
+ "lenovo-thinkpad-t490s": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+t490s&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadt490s&toolid=10001&mkevt=1",
+  "label": "Search used ThinkPad T490s listings on eBay"
+ },
+ "surface-laptop-1st-gen": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=surface+laptop+2017&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=surfacelaptop1stgen&toolid=10001&mkevt=1",
+  "label": "Search used Surface Laptop (1st Gen, 2017) listings on eBay"
  },
  "macbook-pro-2016-touch-bar": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=macbook+pro+2016+15+inch+touch+bar+intel&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=mbp201615touchbar&toolid=10001&mkevt=1",
   "label": "Search used 15-inch 2016 Touch Bar MacBook Pro listings on eBay"
  },
+ "asus-chromebook-c523n": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=asus+chromebook+(c523n,c523na)&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=asuschromebookc523n&toolid=10001&mkevt=1",
+  "label": "Search used ASUS Chromebook C523N listings on eBay"
+ },
+ "surface-pro-3": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=microsoft+surface+pro+3&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=surfacepro3&toolid=10001&mkevt=1",
+  "label": "Search used Surface Pro 3 (2014) listings on eBay"
+ },
+ "lenovo-thinkpad-t470s": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+t470s&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadt470s&toolid=10001&mkevt=1",
+  "label": "Search used ThinkPad T470s listings on eBay"
+ },
+ "surface-go-2018": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=surface+go+2018&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=surfacego2018&toolid=10001&mkevt=1",
+  "label": "Search used Surface Go (2018) listings on eBay"
+ },
  "surface-laptop-3": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=surface+laptop+3+2019&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=surfacelaptop32019&toolid=10001&mkevt=1",
   "label": "Search used Surface Laptop 3 (2019) listings on eBay"
+ },
+ "lenovo-thinkpad-t480": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+t480+-t480s&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=t480exact&toolid=10001&mkevt=1",
+  "label": "Search used ThinkPad T480 listings on eBay"
+ },
+ "dell-xps-13-2026": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=dell+xps+13+2026&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=dellxps132026&toolid=10001&mkevt=1",
+  "label": "Search used Dell XPS 13 (2026) listings on eBay"
+ },
+ "macbook-pro-m1-2020": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=macbook+pro+13+m1&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=macbookprom12020&toolid=10001&mkevt=1",
+  "label": "Search used 13-inch M1 MacBook Pro (2020) listings on eBay"
+ },
+ "macbook-air-m1-2020": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=macbook+air+m1&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=macbookairm12020&toolid=10001&mkevt=1",
+  "label": "Search used M1 MacBook Air (2020) listings on eBay"
+ },
+ "acer-swift-3": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=acer+swift+3+sf314&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=acerswift3&toolid=10001&mkevt=1",
+  "label": "Search used Acer Swift 3 (SF314) listings on eBay"
+ },
+ "dell-latitude-7440": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=dell+latitude+7440&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=delllatitude7440&toolid=10001&mkevt=1",
+  "label": "Search used Dell Latitude 7440 listings on eBay"
+ },
+ "lenovo-thinkpad-p14s": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+p14s&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadp14s&toolid=10001&mkevt=1",
+  "label": "Search used ThinkPad P14s listings on eBay"
+ },
+ "dell-latitude-7350-detachable": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=dell+latitude+7350+detachable&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=delllatitude7350detachable&toolid=10001&mkevt=1",
+  "label": "Search used Dell Latitude 7350 Detachable listings on eBay"
+ },
+ "macbook-air-m3": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=macbook+air+m3&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=macbookairm3&toolid=10001&mkevt=1",
+  "label": "Search used M3 MacBook Air listings on eBay"
+ },
+ "lenovo-thinkpad-x1-carbon": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+x1+carbon&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadx1carbon&toolid=10001&mkevt=1",
+  "label": "Search used ThinkPad X1 Carbon listings on eBay"
+ },
+ "framework-laptop-12": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=framework+laptop+12&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=frameworklaptop12&toolid=10001&mkevt=1",
+  "label": "Search used Framework Laptop 12 listings on eBay"
+ },
+ "lenovo-thinkpad-e14": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+e14&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpade14&toolid=10001&mkevt=1",
+  "label": "Search used ThinkPad E14 listings on eBay"
+ },
+ "hp-elitebook-840": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=hp+elitebook+840&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=hpelitebook840&toolid=10001&mkevt=1",
+  "label": "Search used HP EliteBook 840 listings on eBay"
+ },
+ "lenovo-yoga": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=lenovo+yoga+-snapdragon&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovoyoga&toolid=10001&mkevt=1",
+  "label": "Search used Lenovo Yoga listings on eBay"
+ },
+ "hp-elitebook-830": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=hp+elitebook+830&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=hpelitebook830&toolid=10001&mkevt=1",
+  "label": "Search used HP EliteBook 830 listings on eBay"
+ },
+ "hp-elitebook-860-850": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=hp+elitebook+(860,850)&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=hpelitebook860850&toolid=10001&mkevt=1",
+  "label": "Search used HP EliteBook 860 and 850 listings on eBay"
+ },
+ "lenovo-thinkpad-x13": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+x13+-x13s+-yoga&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadx13&toolid=10001&mkevt=1",
+  "label": "Search used ThinkPad X13 listings on eBay"
  }
 }

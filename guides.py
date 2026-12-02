@@ -1,9 +1,26 @@
 # Buyer guides built from the owner reports in build.py DATA. Prose only restates sourced reports.
+import html, json, os
 NOTE=('<p><em>These guides collect public owner reports. We haven\'t tested these machines ourselves. '
  '"Unknown" means nobody has reported on that part yet, not that it fails. A "works" report means one owner said it worked for them, '
  'not that every feature is confirmed. Reports are dated; newer releases can change results. Last reviewed: Nov 8, 2026.</em></p>')
 def X(u,t="source"): return f'<a href="{u}">{t}</a>'
 def L(slug,t): return f'<a href="../laptops/{slug}.html">{t}</a>'
+_AFF_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "affiliate_links.json")
+_AFF = json.load(open(_AFF_PATH)) if os.path.exists(_AFF_PATH) else {}
+DISCLOSURE = "As an eBay Partner Network affiliate, I may earn a commission from qualifying purchases."
+def buys(slugs, note):
+    missing = [s for s in slugs if s not in _AFF]
+    if missing:
+        raise SystemExit("affiliate slug missing from affiliate_links.json: " + ", ".join(missing))
+    items = []
+    for s in slugs:
+        v = _AFF[s]
+        url = html.escape(v["url"], quote=True)
+        label = html.escape(v.get("label") or "Search used listings on eBay")
+        items.append(f'<li><a href="{url}" rel="sponsored nofollow noopener">{label}</a></li>')
+    return ('<h3>Search used listings on eBay</h3><div class="buy"><p>' + html.escape(note) + '</p><ul>'
+            + "".join(items) + '</ul><p><small>' + DISCLOSURE
+            + " We don't check listings; confirm the exact model and variant before buying. Affiliate links never change a compatibility status.</small></p></div>")
 GUIDES=[
 dict(slug="used-thinkpads",title="Used ThinkPads on Omarchy: what owners report",
  desc="Owner reports of Omarchy on seven ThinkPad models (T480, T490s, T14s Gen 3, T14 Gen 2, T470s, T450, X200), with sources and what is still unreported.",
@@ -25,7 +42,8 @@ dict(slug="used-thinkpads",title="Used ThinkPads on Omarchy: what owners report"
 <h3>General used-laptop checks (general advice, not from these reports)</h3><ul>
 <li>Ask the seller for the battery's health or wear figure. Battery wear differs from unit to unit; the T490s owner reported 90% on theirs.</li>
 <li>Ask whether a BIOS/supervisor password is set. Former business laptops sometimes arrive locked.</li>
-<li>Check that the listing names the exact model and CPU.</li></ul>"""),
+<li>Check that the listing names the exact model and CPU.</li></ul>
+{buys(["lenovo-thinkpad-t480","lenovo-thinkpad-t490s","lenovo-thinkpad-t14s-gen-3","lenovo-thinkpad-t14-gen-2-intel","lenovo-thinkpad-t470s","lenovo-thinkpad-t450"],"These links cover the ThinkPads in this guide that have everyday owner reports. The X200 is left out: its only report is a pre-release install, and that page is marked experimental.")}"""),
 dict(slug="intel-macbooks",title="Old Intel MacBooks on Omarchy: what owners report",
  desc="Owner reports of Omarchy on the 2015 Intel MacBook Pro and the 2016 15-inch Touch Bar MacBook Pro, with the reported T1 sound fix and sources.",
  related=["macbook-pro-2015","macbook-pro-2016-touch-bar"],
@@ -41,7 +59,8 @@ dict(slug="intel-macbooks",title="Old Intel MacBooks on Omarchy: what owners rep
 <h3>Checks before buying a used Intel Mac (Apple's documentation)</h3><ul>
 <li>Ask whether a firmware password is set. On an Intel Mac it blocks starting up from any disk other than the chosen startup disk, and Apple removes a forgotten one only with proof of purchase (<a href="https://support.apple.com/en-us/102384">Apple: Set a firmware password on your Mac</a>).</li>
 <li>Ask the seller to follow Apple's steps for preparing a Mac for sale, including signing out and erasing it (<a href="https://support.apple.com/en-us/102773">Apple: What to do before you sell your Mac</a>). Apple's Activation Lock applies to Macs with Apple silicon or the T2 chip (<a href="https://support.apple.com/en-us/102541">Apple: Activation Lock for Mac</a>).</li>
-<li>Confirm the exact year and screen size from the model, not the listing title. One owner here wrote "I think it's from 2016."</li></ul>"""),
+<li>Confirm the exact year and screen size from the model, not the listing title. One owner here wrote "I think it's from 2016."</li></ul>
+{buys(["macbook-pro-2015","macbook-pro-2016-touch-bar"],"These links cover the two Intel MacBook Pros this guide reports on. Apple silicon Macs are separate pages and are not linked here.")}"""),
 dict(slug="surface",title="Microsoft Surface on Omarchy: what owners report",
  desc="Owner reports of Omarchy on Surface Laptop 3, Surface Pro 3, Surface Go, Surface Laptop 1st Gen and the experimental Surface Laptop 7 Snapdragon, with sources.",
  related=["surface-"],
@@ -59,5 +78,6 @@ dict(slug="surface",title="Microsoft Surface on Omarchy: what owners report",
 <li>Reports don't carry over to other Surface models or CPU variants.</li></ul>
 <h3>General used-device checks (general advice, not from these reports)</h3><ul>
 <li>Confirm the exact model and CPU/memory variant.</li><li>Ask about battery condition and whether a working charger is included.</li>
-<li>If you need a keyboard, confirm the Type Cover is included.</li></ul>"""),
+<li>If you need a keyboard, confirm the Type Cover is included.</li></ul>
+{buys(["surface-laptop-3","surface-pro-3","surface-go-2018","surface-laptop-1st-gen"],"These links cover the Surface devices in this guide with everyday owner reports. The Surface Laptop 7 Snapdragon is left out: that entry is an in-progress build marked experimental.")}"""),
 ]
