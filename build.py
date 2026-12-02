@@ -435,7 +435,7 @@ about="""<h2>About &amp; methodology</h2><p>This site collects <em>public, first
 <ul><li>Every compatibility claim links to its source. We don't test hardware ourselves (yet).</li><li>“Unknown” means nobody has reported on it yet. It doesn't mean the feature is broken.</li>
 <li>Overall status follows the report: <em>Works</em>, <em>Works (minor fix)</em>, <em>Experimental</em>, or <em>Problems</em>.</li><li>Quotes are copied word for word. Reports are dated, and newer kernels and Omarchy releases can change results.</li>
 <li>Corrections are welcome via the <a href="submit.html">submit page</a>.</li></ul>
-<h2>Affiliate disclosure</h2><p>"+DISCLOSURE+" Some laptop pages may include an eBay link marked with this notice. Owner reports stay free to read, and affiliate links never change a compatibility status.</p>
+<h2>Affiliate disclosure</h2><p>"""+DISCLOSURE+""" Some laptop pages and buyer guides may include an eBay link marked with this notice. Owner reports stay free to read, and affiliate links never change a compatibility status.</p>
 <p>Not affiliated with Omarchy, Basecamp, or any laptop manufacturer.</p>"""
 open("about.html","w").write(page("About",about,full_title="About and method: how this Linux laptop list is sourced",desc="How the list works: public first-hand owner reports only, every claim linked to its source, and unknown means nobody has reported yet.",path="about.html"))
 submit="""<h2>Submit your report</h2><p>Own a laptop running Omarchy or another Linux setup? Send us:</p><ol>
