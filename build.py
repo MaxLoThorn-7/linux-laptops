@@ -371,6 +371,11 @@ dict(slug="asus-vivobook-s",name="ASUS Vivobook S (x86 models: S 14 Intel Lunar 
    "\u201ci fixed deep sleep in my asus vivobook s14 with intel lunar lake after installing omarchy. turns out it was a ugreen usb-c hub that was preventing it among other things.\u201d"),
    ("PARMJEET Mishra (@iamparmjeet) on X, 2026-11-27","https://x.com/iamparmjeet/status/2126345595480895979",
    "\u201ci am using omarchy with asus vivobook s15 laptop. it works fine for me.\u201d (excerpt)")]),
+dict(slug="hp-omnibook-16",name="HP OmniBook 16 (16-inch; generation not stated)",distro="Omarchy",overall="Works (minor fix)",
+  wifi=U,suspend=U,camera=U,audio="Did not work at first (new hardware); fixed by Omarchy's AI agent via opencode, per owner",display=U,battery=U,
+  summary="One owner reports running Omarchy on an HP OmniBook 16-inch. Audio did not work at first because the machine was so new; they ran the AI agent with opencode and it fixed it. The model generation isn't stated, and they don't mention Wi-Fi, suspend, the camera, the display or battery, so those are unknown.",
+  reports=[("Paul (@_paulhulford) on X, 2026-12-01","https://x.com/_paulhulford/status/2127893877201776834",
+   "\u201c@mattmedeiros @cap @omarchy I'm running Omarchy on my Omnibook 16inch. When I first installed Omarchy the audio did not work due to the machine so being new. I ran the ai agent with open code and it fixed it for me! Omarchy is really unique and lightweight\u201d")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
