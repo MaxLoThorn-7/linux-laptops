@@ -45,22 +45,23 @@ dict(slug="used-thinkpads",title="Used ThinkPads on Omarchy: what owners report"
 <li>Check that the listing names the exact model and CPU.</li></ul>
 {buys(["lenovo-thinkpad-t480","lenovo-thinkpad-t490s","lenovo-thinkpad-t14s-gen-3","lenovo-thinkpad-t14-gen-2-intel","lenovo-thinkpad-t470s","lenovo-thinkpad-t450"],"These links cover the ThinkPads in this guide that have everyday owner reports. The X200 is left out: its only report is a pre-release install, and that page is marked experimental.")}"""),
 dict(slug="intel-macbooks",title="Old Intel MacBooks on Omarchy: what owners report",
- desc="Owner reports of Omarchy on the 2015 Intel MacBook Pro and the 2016 15-inch Touch Bar MacBook Pro, with the reported T1 sound fix and sources.",
- related=["macbook-pro-2015","macbook-pro-2016-touch-bar"],
+ desc="Owner reports of Omarchy on the 2015 Intel MacBook Pro, the 2016 15-inch Touch Bar MacBook Pro, and the 2020 13-inch Intel MacBook Pro (MacBookPro16,2), with sources.",
+ related=["macbook-pro-2015","macbook-pro-2016-touch-bar","macbook-pro-13-2020-intel"],
  body=f"""<h2>Old Intel MacBooks on Omarchy: what owners report</h2>{NOTE}
-<p>Our owner reports cover two Intel MacBook Pro models so far.</p>
+<p>Our owner reports cover three Intel MacBook Pro models so far.</p>
 <table><tr><th>Model</th><th>Reports</th><th>What owners said</th><th>Reported issues</th></tr>
 <tr><td>{L("macbook-pro-2015","MacBook Pro (2015, Intel)")}</td><td>2</td><td>A 13" owner: "works like I bought the laptop yesterday" ({X("https://x.com/vladmariang/status/2108285563728240957")}). A second owner (screen size not stated): "works great" ({X("https://x.com/teddybear_lost/status/2107891169464074290")}).</td><td>None reported; no component itemized</td></tr>
-<tr><td>{L("macbook-pro-2016-touch-bar","MacBook Pro 15\" Touch Bar (2016, Intel)")}</td><td>2</td><td>Up and running in about five minutes; owner praises the panel and says it runs a little warm when pushed at 4K ({X("https://x.com/ggcripto/status/2115907647245578318")}). A second owner says Omarchy made their 2016 MacBook Pro work again, screen size not stated ({X("https://x.com/bjorndunkel/status/2115919534255440038")}).</td><td>Sound needed a fix: a missing T1 chip firmware piece plus enabling the speaker channel ({X("https://x.com/ggcripto/status/2115939700082868337")})</td></tr></table>
+<tr><td>{L("macbook-pro-2016-touch-bar","MacBook Pro 15\" Touch Bar (2016, Intel)")}</td><td>2</td><td>Up and running in about five minutes; owner praises the panel and says it runs a little warm when pushed at 4K ({X("https://x.com/ggcripto/status/2115907647245578318")}). A second owner says Omarchy made their 2016 MacBook Pro work again, screen size not stated ({X("https://x.com/bjorndunkel/status/2115919534255440038")}).</td><td>Sound needed a fix: a missing T1 chip firmware piece plus enabling the speaker channel ({X("https://x.com/ggcripto/status/2115939700082868337")})</td></tr>
+<tr><td>{L("macbook-pro-13-2020-intel","MacBook Pro 13\" (2020, Intel, MacBookPro16,2)")}</td><td>1</td><td>Installed on his son's laptop ({X("https://x.com/jpgehrig/status/2129282730508837293")}).</td><td>Wi-Fi needed the T2 driver installed from the terminal. Suspend, camera, audio, display and battery unreported.</td></tr></table>
 <h3>Reading these reports</h3><ul>
 <li>The 2016 Touch Bar owner warns they skipped keeping Apple's EFI partition; read the install notes before wiping the drive.</li>
-<li>We have no reports for other Intel years, including the 2017&ndash;2020 models. Nothing here covers them.</li>
+<li>The 2020 report is only the model the owner named, MacBookPro16,2 (13-inch, four Thunderbolt ports, T2 chip). We have no reports for 2017&ndash;2019, or for other 2020 Intel MacBook Pro variants.</li>
 <li>Apple silicon Macs are separate and use Omarchy's newer native support: see the {L("macbook-air-m1-2020","M1 MacBook Air")} and {L("macbook-pro-m1-2020","M1 MacBook Pro")} pages.</li></ul>
 <h3>Checks before buying a used Intel Mac (Apple's documentation)</h3><ul>
 <li>Ask whether a firmware password is set. On an Intel Mac it blocks starting up from any disk other than the chosen startup disk, and Apple removes a forgotten one only with proof of purchase (<a href="https://support.apple.com/en-us/102384">Apple: Set a firmware password on your Mac</a>).</li>
 <li>Ask the seller to follow Apple's steps for preparing a Mac for sale, including signing out and erasing it (<a href="https://support.apple.com/en-us/102773">Apple: What to do before you sell your Mac</a>). Apple's Activation Lock applies to Macs with Apple silicon or the T2 chip (<a href="https://support.apple.com/en-us/102541">Apple: Activation Lock for Mac</a>).</li>
 <li>Confirm the exact year and screen size from the model, not the listing title. One owner here wrote "I think it's from 2016."</li></ul>
-{buys(["macbook-pro-2015","macbook-pro-2016-touch-bar"],"These links cover the two Intel MacBook Pros this guide reports on. Apple silicon Macs are separate pages and are not linked here.")}"""),
+{buys(["macbook-pro-2015","macbook-pro-2016-touch-bar","macbook-pro-13-2020-intel"],"These links cover the three Intel MacBook Pros this guide reports on. Apple silicon Macs are separate pages and are not linked here.")}"""),
 dict(slug="surface",title="Microsoft Surface on Omarchy: what owners report",
  desc="Owner reports of Omarchy on Surface Laptop 3, Surface Pro 3, Surface Go, Surface Laptop 1st Gen and the experimental Surface Laptop 7 Snapdragon, with sources.",
  related=["surface-"],

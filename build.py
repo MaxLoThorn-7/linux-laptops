@@ -392,6 +392,11 @@ dict(slug="razer-blade-18-2023",name="Razer Blade 18 (2023)",distro="Omarchy",ov
   summary="One owner says he has run Omarchy on his Razer Blade 18 (2023) since around March 2026 and calls it \u201ca beast of a laptop,\u201d but mentions fixes he found along the way without listing them. Component-level details (Wi-Fi, suspend, camera, audio, display, battery) haven't been reported yet.",
   reports=[("Jackman3005 on X, 2026-12-03","https://x.com/Jackman3005/status/2128630683379569069",
    "\u201cI've been rocking the Razer Blade 18\" 2023 on Omarchy since I think March this year. Happy to help with what I've found fixes things\u2026 It's a beast of a laptop for sure!\u201d (excerpt)")]),
+dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel, MacBookPro16,2)",distro="Omarchy (version not stated)",overall="Works (minor fix)",
+  wifi="Needed fix (T2 Wi-Fi driver had to be installed from the terminal)",suspend=U,camera=U,audio=U,display=U,battery=U,
+  summary="One owner installed Omarchy on his son's 2020 MacBook Pro, model identifier MacBookPro16,2 (the 13-inch Intel model with four Thunderbolt ports and a T2 chip). Wi-Fi needed a fix: the T2 Wi-Fi driver had to be installed from the terminal. Suspend, camera, audio, display and battery are still unreported.",
+  reports=[("@jpgehrig on X, 2026-12-05","https://x.com/jpgehrig/status/2129282730508837293",
+   "\u201cInstalled @omarchy on my son's MacBook Pro 16,2 (2020). We had some terminal fun getting the t2 wifi driver installed. Now it's dinner time, and guess who is too busy hacking. That's the Omarchy vibe !!!\u201d")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
