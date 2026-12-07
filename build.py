@@ -397,6 +397,15 @@ dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel,
   summary="One owner installed Omarchy on his son's 2020 MacBook Pro, model identifier MacBookPro16,2 (the 13-inch Intel model with four Thunderbolt ports and a T2 chip). Wi-Fi needed a fix: the T2 Wi-Fi driver had to be installed from the terminal. Suspend, camera, audio, display and battery are still unreported.",
   reports=[("@jpgehrig on X, 2026-12-05","https://x.com/jpgehrig/status/2129282730508837293",
    "\u201cInstalled @omarchy on my son's MacBook Pro 16,2 (2020). We had some terminal fun getting the t2 wifi driver installed. Now it's dinner time, and guess who is too busy hacking. That's the Omarchy vibe !!!\u201d")]),
+ dict(slug="asus-zenbook-a16-ux3607oa",name="ASUS Zenbook A16 UX3607OA (Snapdragon X2)",distro="Omarchy 4.6 (ARM64)",overall="Works (suspend issue)",
+  wifi=U,suspend="Lid-close suspend works; menu suspend (Super+Space) keeps waking until battery dies for this owner",camera="Webcam and IR camera/illuminator work; IR face unlock possible via owner's guide (Himax HM1092)",audio="Audio and mic work",display="OLED screen reported beautiful",battery=U,
+  summary="One owner on X installed Omarchy 4.6 (ARM64) on this Snapdragon X2 Zenbook and says most things work: audio, mic, webcam, IR camera and USB. Suspend from the menu keeps waking the laptop; lid-close suspend is his workaround. Wi-Fi and battery life are unreported. He also runs a local Qwen 35B model on its 48 GB of RAM.",
+  reports=[("@JLuethe on X, 2026-12-06","https://x.com/JLuethe/status/2129486970862838144",
+   "\u201cWindows was fun for a few minutes, then I installed Omarchy 4.6. The OLED screen is beautiful, Everything on this Snapdragon machine seems to work: audio, mic, web cam, infrared cam, USB.\u201d"),
+   ("@JLuethe on X, 2026-12-07","https://x.com/JLuethe/status/2129746536880070689",
+   "\u201cI got one of these yesterday, 16 second Omarchy 4.6 install, Most things work very well. I have to tinker with suspend though\u2026 When I use Super space - Suspend the laptop continuously wakes up till the battery is dead.\u201d"),
+   ("@JLuethe on X, 2026-12-07 (IR face unlock guide)","https://x.com/JLuethe/status/2129775650840207587",
+   "\u201cFor anyone with an ASUS Zenbook A16 UX3607OA running Omarchy 4.6 [ARM64], here is a guide for using the Himax HM1092 sensor for Infrared face unlock.\u201d")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
