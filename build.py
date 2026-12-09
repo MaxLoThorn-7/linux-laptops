@@ -419,6 +419,11 @@ dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel,
    "\u201cOut of the box with omarchy my x2e A14 would not sleep at all, would have to restart. Got to the point where s2idle is working but still no deep sleep.\u201d"),
    ("@EdiVieira9 on X, 2026-12-07","https://x.com/EdiVieira9/status/2130077653470425565",
    "\u201cInstalled Omarchy today on my 2025 Asus A14 (Snapdragon)\u2026 I was a little nervous about this one, but it went flawlessly.\u201d (excerpt)")]),
+ dict(slug="dell-latitude-5285",name="Dell Latitude 5285 (2017, 12.3\" 2-in-1 detachable)",distro="Omarchy (version not stated)",overall="Works (few details)",
+  wifi=U,suspend=U,camera=U,audio=U,display=U,battery=U,
+  summary="One owner on X had an old Dell Latitude 5285 (2017, 12.3-inch 2-in-1 detachable; Intel Core i5-7300U, 8 GB RAM). Windows had stalled on updates past Windows 10, so they installed Omarchy (version not stated). The install took about 8 minutes, and they say it \u201cruns pretty snappy.\u201d They don't mention any specific hardware, so Wi-Fi, suspend, camera, audio, the display and touchscreen, the pen and battery are all still unreported.",
+  reports=[("@iliaa on X, 2026-12-08","https://x.com/iliaa/status/2130445821556449405",
+   "\u201cHad an old Dell Latitude 5285, Windows refused to update past Win10 and just stalled on updates... Threw in the towel, installed Omarchy, took all of 8 minutes on really old machine (i5-7300U w/8gb of ram). It runs pretty snappy, wow, back from the dead... thanks @dhh\u201d")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
