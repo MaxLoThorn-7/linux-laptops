@@ -437,6 +437,11 @@ dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel,
    "\u201cWhat a better B-day present to myself than converting my LG Gram that Iove to Omarchy. It rocked OpenMandriva since April 2025 but now it's time to modernize it. Installed super fast, configured Claude, made a list in Claude of how I want it to run (gestures, shortcuts, sizes, etc) and a few minutes later I feel 100% at home already!.\u201d"),
    ("Aldo (@aldozampatti) on X, 2026-12-03 (Spanish; model identification only)","https://x.com/aldozampatti/status/2128309009539113265",
    "\u201cLa m\u00eda tiene white (esta es mi LG GRAM 16z90r que amo!), pero la anterior con RGB siempre us\u00e9 con just white\u201d (identifies this owner's machine as an LG GRAM 16z90r; this reply gives no Omarchy hardware result)")]),
+ dict(slug="xiaomi-mi-notebook-pro-2017",name="Xiaomi Mi Notebook Pro (2017, TM1701)",distro="Omarchy 4.6.1",overall="Works",
+  wifi="Works",suspend=U,camera="Works",audio="Works (speakers and mic)",display="Works",battery=U,
+  summary="One owner on X says a 2017 Xiaomi Mi Notebook Pro (TM1701) runs Omarchy 4.6.1 nine years on. Everything they tested worked: Wi-Fi, Bluetooth, the webcam, the mic, the speakers, the display, and every key on the keyboard. They also say it ran a local 4B model with Ollama. Suspend and battery life are unreported, so those stay unknown.",
+  reports=[("@gda_labs on X, 2026-12-10","https://x.com/gda_labs/status/2131049439716676026",
+   "“Nine years on, our 2017 Xiaomi Mi Notebook Pro (TM1701) runs @omarchy 4.6.1. Everything we tested worked: Wi-Fi, Bluetooth, webcam, mic, speakers, display, and every key on the keyboard. As a bonus, it even ran a local 4B model with Ollama.”")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
