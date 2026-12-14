@@ -442,6 +442,11 @@ dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel,
   summary="One owner on X says a 2017 Xiaomi Mi Notebook Pro (TM1701) runs Omarchy 4.6.1 nine years on. Everything they tested worked: Wi-Fi, Bluetooth, the webcam, the mic, the speakers, the display, and every key on the keyboard. They also say it ran a local 4B model with Ollama. Suspend and battery life are unreported, so those stay unknown.",
   reports=[("@gda_labs on X, 2026-12-10","https://x.com/gda_labs/status/2131049439716676026",
    "“Nine years on, our 2017 Xiaomi Mi Notebook Pro (TM1701) runs @omarchy 4.6.1. Everything we tested worked: Wi-Fi, Bluetooth, webcam, mic, speakers, display, and every key on the keyboard. As a bonus, it even ran a local 4B model with Ollama.”")]),
+ dict(slug="lenovo-legion-7a-15-ryzen-ai-max",name="Lenovo Legion 7a 15\" (Ryzen AI Max+ 392)",distro="Omarchy",overall="Works",
+  wifi=U,suspend=U,camera=U,audio=U,display=U,battery=U,
+  summary="One owner running Omarchy on a Legion 7a 15\" with the Ryzen AI Max+ 392 and 64GB of shared memory calls it awesome and says he's very happy with it. He didn't report on specific hardware like Wi-Fi, suspend or battery yet.",
+  reports=[("Roman (@h0r0m4n) on X, 2026-12-08","https://x.com/h0r0m4n/status/2130289939233362279",
+   "\u201cI'm running Omarchy on my Lenovo Legion 7a 15\" with the Ryzen AI Max+ 392 and 64GB of shared memory. It's awesome. I wish I had 128GB, but honestly, I'm super happy.\u201d")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
