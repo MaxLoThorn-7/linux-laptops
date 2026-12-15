@@ -447,6 +447,11 @@ dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel,
   summary="One owner running Omarchy on a Legion 7a 15\" with the Ryzen AI Max+ 392 and 64GB of shared memory calls it awesome and says he's very happy with it. He didn't report on specific hardware like Wi-Fi, suspend or battery yet.",
   reports=[("Roman (@h0r0m4n) on X, 2026-12-08","https://x.com/h0r0m4n/status/2130289939233362279",
    "\u201cI'm running Omarchy on my Lenovo Legion 7a 15\" with the Ryzen AI Max+ 392 and 64GB of shared memory. It's awesome. I wish I had 128GB, but honestly, I'm super happy.\u201d")]),
+ dict(slug="lenovo-thinkpad-t420",name="Lenovo ThinkPad T420",distro="Omarchy",overall="Works",
+  wifi=U,suspend=U,camera=U,audio=U,display=U,battery=U,
+  summary="One owner is learning Omarchy on an old ThinkPad T420 and says even the fingerprint reader works. He didn't report on Wi-Fi, suspend, camera, audio, display or battery yet.",
+  reports=[("@MichaelDag on X, 2026-12-14","https://x.com/MichaelDag/status/2132542177138143657",
+   "\u201cLearning @omarchy with old Thinkpad T420, even fingerprint works \U0001F440\u201d")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
