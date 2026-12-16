@@ -452,6 +452,11 @@ dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel,
   summary="One owner is learning Omarchy on an old ThinkPad T420 and says even the fingerprint reader works. He didn't report on Wi-Fi, suspend, camera, audio, display or battery yet.",
   reports=[("@MichaelDag on X, 2026-12-14","https://x.com/MichaelDag/status/2132542177138143657",
    "\u201cLearning @omarchy with old Thinkpad T420, even fingerprint works \U0001F440\u201d")]),
+ dict(slug="lenovo-thinkpad-p1-gen-7",name="Lenovo ThinkPad P1 Gen 7",distro="Omarchy",overall="Works",
+  wifi=U,suspend=U,camera=U,audio=U,display=U,battery=U,
+  summary="One owner has moved almost entirely to Omarchy on this ThinkPad P1 Gen 7 and uses it for almost everything personally. No other hardware details were given, so Wi-Fi, suspend, camera, audio, display and battery are still unknown.",
+  reports=[("@thedustinmore on X, 2026-12-16","https://x.com/thedustinmore/status/2133040242513072254",
+   "\u201c@dhh Thanks so you I've transitioned almost entirely to Omarchy, using my Lenovo ThinkPad P1 Gen 7. I still occasionally use my MacBook and unfortunately I am stuck with Windows for work, but I use Omarchy for almost everything personally.\u201d")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
