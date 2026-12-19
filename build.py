@@ -462,6 +462,11 @@ dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel,
   summary="One owner on X enjoys a 2022 Dell XPS 13 Plus 9320 running Omarchy and says it is worth the struggle. The battery is the only complaint they mention. They didn't report on Wi-Fi, suspend, camera, audio or the display, so those stay unknown.",
   reports=[("@tcballard on X, 2026-12-16","https://x.com/tcballard/status/2133320711653441904",
    "\u201ccannot believe how much I enjoy using this machine now Dell XPS 13 Plus 9320 from 2022 running @omarchy \u2026 shame about the battery, but it\u2019s worth the struggle thank you @dhh \u270c\ufe0f\u201d")]),
+ dict(slug="surface-laptop-go-1st-gen",name="Microsoft Surface Laptop Go (1st Gen, model 1943)",distro="Omarchy",overall="Works",
+  wifi=U,suspend=U,camera=U,audio=U,display=U,battery=U,
+  summary="One owner on X installed Omarchy on a 1st-generation Microsoft Surface Laptop Go (model 1943, Intel Core i5-1035G1, 16 GB RAM), replacing Windows 11, and reports three weeks later that they haven't looked back and it does everything they need. They didn't report on Wi-Fi, suspend, camera, audio, display or battery life, so those stay unknown.",
+  reports=[("Ryan Fouts (@RyanFouts) on X, 2026-12-18","https://x.com/RyanFouts/status/2134119460193853815",
+   "\u201c@dhh I was given a Microsoft Surface Laptop Go (1st generation, model 1943) with an Intel Core i5-1035G1 and 16 GB of RAM. Promptly removed the Windows 11 virus and installed Omarchy and haven't looked back. It's a great machine to do everything I need to.\u201d")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
