@@ -467,6 +467,13 @@ dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel,
   summary="One owner on X installed Omarchy on a 1st-generation Microsoft Surface Laptop Go (model 1943, Intel Core i5-1035G1, 16 GB RAM), replacing Windows 11, and reports three weeks later that they haven't looked back and it does everything they need. They didn't report on Wi-Fi, suspend, camera, audio, display or battery life, so those stay unknown.",
   reports=[("Ryan Fouts (@RyanFouts) on X, 2026-12-18","https://x.com/RyanFouts/status/2134119460193853815",
    "\u201c@dhh I was given a Microsoft Surface Laptop Go (1st generation, model 1943) with an Intel Core i5-1035G1 and 16 GB of RAM. Promptly removed the Windows 11 virus and installed Omarchy and haven't looked back. It's a great machine to do everything I need to.\u201d")]),
+ dict(slug="dell-xps-15-9550",name="Dell XPS 15 9550 (2015)",distro="Omarchy",overall="Works (minor fix)",
+  wifi="Needed fix (BIOS airplane-mode radio switch blocked Broadcom BCM43602 / brcmfmac until toggled via dell_laptop force_rfkill=1)",suspend=U,camera=U,audio=U,display=U,battery=U,
+  summary="One report on X (with a step-by-step write-up) covers installing Omarchy on a friend's Dell XPS 15 9550 (BIOS 01.00.07, 2015). Wi-Fi on the Broadcom BCM43602 (brcmfmac) card initially failed every scan because the Dell BIOS airplane-mode radio switch had Wi-Fi and Bluetooth hard-blocked invisibly to Linux; reloading dell_laptop with force_rfkill=1 exposed the dell-wifi hard block so it could be toggled off and on to fix Wi-Fi. Suspend, camera, audio, display, and battery life were not reported and stay unknown.",
+  reports=[("Wiseman Umanah (@0xwisemanumanah) on X, 2026-12-20","https://x.com/0xwisemanumanah/status/2134438633738297572",
+   "\u201cGot another friend onto it. We hit a Wi-Fi issue on his Dell XPS 15 9550, which turned out to be a hidden BIOS airplane-mode block, not the driver. Fixed it and wrote up every step here\u201d (excerpt)"),
+   ("Wiseman Umanah write-up, 2026-12-19","https://techwhiz.hashnode.dev/fixing-wi-fi-on-a-dell-xps-15-9550-running-omarchy",
+   "\u201cA friend\u2019s Dell XPS 15 9550 running Omarchy could not see a single Wi-Fi network\u2026 Reload dell_laptop with force_rfkill=1, look for dell-wifi as hard blocked, then toggle it off and on to clear it.\u201d (excerpt)")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}

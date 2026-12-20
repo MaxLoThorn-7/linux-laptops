@@ -194,5 +194,9 @@
  "surface-laptop-go-1st-gen": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=microsoft+surface+laptop+go+1943&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=surfacelaptopgo1stgen&toolid=10001&mkevt=1",
   "label": "Search used Microsoft Surface Laptop Go (1st Gen, model 1943) listings on eBay"
+ },
+ "dell-xps-15-9550": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=dell+xps+15+9550&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=dellxps159550&toolid=10001&mkevt=1",
+  "label": "Search used Dell XPS 15 9550 listings on eBay"
  }
 }
