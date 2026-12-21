@@ -474,6 +474,13 @@ dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel,
    "\u201cGot another friend onto it. We hit a Wi-Fi issue on his Dell XPS 15 9550, which turned out to be a hidden BIOS airplane-mode block, not the driver. Fixed it and wrote up every step here\u201d (excerpt)"),
    ("Wiseman Umanah write-up, 2026-12-19","https://techwhiz.hashnode.dev/fixing-wi-fi-on-a-dell-xps-15-9550-running-omarchy",
    "\u201cA friend\u2019s Dell XPS 15 9550 running Omarchy could not see a single Wi-Fi network\u2026 Reload dell_laptop with force_rfkill=1, look for dell-wifi as hard blocked, then toggle it off and on to clear it.\u201d (excerpt)")]),
+ dict(slug="dell-precision-5570",name="Dell Precision 5570",distro="Omarchy / Ubuntu 26.04",overall="Works",
+  wifi=U,suspend=U,camera=U,audio=U,display=U,battery="Owner reports 3\u20134h on Omarchy (up from ~1h max on Debian)",
+  summary="One owner on X reports Omarchy runs great on a Dell Precision 5570, with battery life improving from about an hour max on Debian to 3\u20134 hours on Omarchy. Another owner reports running Ubuntu 26.04 on a Dell Precision 5570 (upgraded from its factory Linux install). Neither report covers Wi-Fi, suspend, camera, audio or display, so those stay unknown.",
+  reports=[("RetroBreeze (@RetroBreezeYT) on X, 2026-12-20","https://x.com/RetroBreezeYT/status/2134767345079849098",
+   "\u201cIt's great on my Dell Precision 5570 too! It went from about an hour max on Debian to 3-4 on Omarchy. Cheers!\u201d (in a thread about Omarchy battery life)"),
+   ("Dee Zee (@DeeZee84547086) on X, 2026-11-27","https://x.com/DeeZee84547086/status/2126113458760658992",
+   "\u201cDell offers Linux for many of its laptops, and I bought a few of those. Typing this on Dell Precision 5570, running Ubuntu 26.04, and upgrade from the original it came with.\u201d")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
