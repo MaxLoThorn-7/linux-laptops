@@ -202,5 +202,9 @@
  "dell-precision-5570": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=dell+precision+5570&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=dellprecision5570&toolid=10001&mkevt=1",
   "label": "Search used Dell Precision 5570 listings on eBay"
+ },
+ "macbook-pro-2019-intel": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=macbook+pro+2019+intel&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=macbookpro2019intel&toolid=10001&mkevt=1",
+  "label": "Search used 2019 Intel MacBook Pro listings on eBay"
  }
 }
