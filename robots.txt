@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maxlothorn-7.github.io/linux-laptops/sitemap.xml
