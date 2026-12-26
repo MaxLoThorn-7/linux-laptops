@@ -1,210 +1,314 @@
 {
  "lenovo-x9-15p": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=lenovo+x9-15p&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovox915p&toolid=10001&mkevt=1",
-  "label": "Search used Lenovo X9-15p listings on eBay"
+  "label": "Search used Lenovo X9-15p listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20X9-15p&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo X9-15p listings on Amazon"
  },
  "framework-13-amd": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=framework+laptop+13+amd&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=framework13amd&toolid=10001&mkevt=1",
-  "label": "Search used Framework Laptop 13 (AMD) listings on eBay"
+  "label": "Search used Framework Laptop 13 (AMD) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Framework%20Laptop%2013%20%28AMD%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Framework Laptop 13 (AMD) listings on Amazon"
  },
  "dell-xps-14-panther-lake": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=dell+xps+14+(2026,panther)&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=dellxps14pantherlake&toolid=10001&mkevt=1",
-  "label": "Search used Dell XPS 14 (2026, Panther Lake) listings on eBay"
+  "label": "Search used Dell XPS 14 (2026, Panther Lake) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Dell%20XPS%2014%20%28Panther%20Lake%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Dell XPS 14 (Panther Lake) listings on Amazon"
  },
  "lenovo-thinkpad-t450": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+t450+-t450s&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadt450&toolid=10001&mkevt=1",
-  "label": "Search used ThinkPad T450 listings on eBay"
+  "label": "Search used ThinkPad T450 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20ThinkPad%20T450&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo ThinkPad T450 listings on Amazon"
  },
  "macbook-pro-2015": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=macbook+pro+2015+intel&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=macbookpro2015&toolid=10001&mkevt=1",
-  "label": "Search used 2015 Intel MacBook Pro listings on eBay"
+  "label": "Search used 2015 Intel MacBook Pro listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Apple%20MacBook%20Pro%20%282015%2C%20Intel%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Apple MacBook Pro (2015, Intel) listings on Amazon"
  },
  "asus-rog-strix-g15-g512lv": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=asus+rog+strix+g15+g512lv&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=asusrogstrixg15g512lv&toolid=10001&mkevt=1",
-  "label": "Search used ASUS ROG Strix G15 (G512LV) listings on eBay"
+  "label": "Search used ASUS ROG Strix G15 (G512LV) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=ASUS%20ROG%20Strix%20G15%20%28G512LV%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search ASUS ROG Strix G15 (G512LV) listings on Amazon"
  },
  "lenovo-thinkpad-t14s-gen-3": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+t14s+gen+3&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadt14sgen3&toolid=10001&mkevt=1",
-  "label": "Search used ThinkPad T14s Gen 3 listings on eBay"
+  "label": "Search used ThinkPad T14s Gen 3 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20ThinkPad%20T14s%20Gen%203&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo ThinkPad T14s Gen 3 listings on Amazon"
  },
  "lenovo-thinkpad-t14-gen-2-intel": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+t14+gen+2+-t14s+-amd+-ryzen&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadt14gen2intel&toolid=10001&mkevt=1",
-  "label": "Search used ThinkPad T14 Gen 2 (Intel) listings on eBay"
+  "label": "Search used ThinkPad T14 Gen 2 (Intel) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20ThinkPad%20T14%20Gen%202%20%28Intel%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo ThinkPad T14 Gen 2 (Intel) listings on Amazon"
  },
  "asus-expertbook-b9": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=asus+expertbook+b9&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=asusexpertbookb9&toolid=10001&mkevt=1",
-  "label": "Search used ASUS ExpertBook B9 listings on eBay"
+  "label": "Search used ASUS ExpertBook B9 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=ASUS%20ExpertBook%20B9%20%28generation%20not%20stated%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search ASUS ExpertBook B9 (generation not stated) listings on Amazon"
  },
  "lenovo-thinkpad-t490s": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+t490s&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadt490s&toolid=10001&mkevt=1",
-  "label": "Search used ThinkPad T490s listings on eBay"
+  "label": "Search used ThinkPad T490s listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20ThinkPad%20T490s&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo ThinkPad T490s listings on Amazon"
  },
  "surface-laptop-1st-gen": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=surface+laptop+2017&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=surfacelaptop1stgen&toolid=10001&mkevt=1",
-  "label": "Search used Surface Laptop (1st Gen, 2017) listings on eBay"
+  "label": "Search used Surface Laptop (1st Gen, 2017) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Microsoft%20Surface%20Laptop%20%281st%20Gen%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Microsoft Surface Laptop (1st Gen) listings on Amazon"
  },
  "macbook-pro-2016-touch-bar": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=macbook+pro+2016+15+inch+touch+bar+intel&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=mbp201615touchbar&toolid=10001&mkevt=1",
-  "label": "Search used 15-inch 2016 Touch Bar MacBook Pro listings on eBay"
+  "label": "Search used 15-inch 2016 Touch Bar MacBook Pro listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Apple%20MacBook%20Pro%2015%22%20with%20Touch%20Bar%20%282016%2C%20Intel%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Apple MacBook Pro 15\" with Touch Bar (2016, Intel) listings on Amazon"
  },
  "asus-chromebook-c523n": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=asus+chromebook+(c523n,c523na)&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=asuschromebookc523n&toolid=10001&mkevt=1",
-  "label": "Search used ASUS Chromebook C523N listings on eBay"
+  "label": "Search used ASUS Chromebook C523N listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=ASUS%20Chromebook%20C523N&tag=wellwaterdeco-20",
+  "amazon_label": "Search ASUS Chromebook C523N listings on Amazon"
  },
  "surface-pro-3": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=microsoft+surface+pro+3&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=surfacepro3&toolid=10001&mkevt=1",
-  "label": "Search used Surface Pro 3 (2014) listings on eBay"
+  "label": "Search used Surface Pro 3 (2014) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Microsoft%20Surface%20Pro%203%20%282014%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Microsoft Surface Pro 3 (2014) listings on Amazon"
  },
  "lenovo-thinkpad-t470s": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+t470s&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadt470s&toolid=10001&mkevt=1",
-  "label": "Search used ThinkPad T470s listings on eBay"
+  "label": "Search used ThinkPad T470s listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20ThinkPad%20T470s&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo ThinkPad T470s listings on Amazon"
  },
  "surface-go-2018": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=surface+go+2018&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=surfacego2018&toolid=10001&mkevt=1",
-  "label": "Search used Surface Go (2018) listings on eBay"
+  "label": "Search used Surface Go (2018) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Microsoft%20Surface%20Go%20%282018%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Microsoft Surface Go (2018) listings on Amazon"
  },
  "surface-laptop-3": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=surface+laptop+3+2019&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=surfacelaptop32019&toolid=10001&mkevt=1",
-  "label": "Search used Surface Laptop 3 (2019) listings on eBay"
+  "label": "Search used Surface Laptop 3 (2019) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Microsoft%20Surface%20Laptop%203%20%282019%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Microsoft Surface Laptop 3 (2019) listings on Amazon"
  },
  "lenovo-thinkpad-t480": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+t480+-t480s&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=t480exact&toolid=10001&mkevt=1",
-  "label": "Search used ThinkPad T480 listings on eBay"
+  "label": "Search used ThinkPad T480 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20ThinkPad%20T480%20%282018%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo ThinkPad T480 (2018) listings on Amazon"
  },
  "dell-xps-13-2026": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=dell+xps+13+2026&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=dellxps132026&toolid=10001&mkevt=1",
-  "label": "Search used Dell XPS 13 (2026) listings on eBay"
+  "label": "Search used Dell XPS 13 (2026) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Dell%20XPS%2013%20%282026%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Dell XPS 13 (2026) listings on Amazon"
  },
  "macbook-pro-m1-2020": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=macbook+pro+13+m1&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=macbookprom12020&toolid=10001&mkevt=1",
-  "label": "Search used 13-inch M1 MacBook Pro (2020) listings on eBay"
+  "label": "Search used 13-inch M1 MacBook Pro (2020) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Apple%20MacBook%20Pro%2013%22%20%28M1%2C%202020%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Apple MacBook Pro 13\" (M1, 2020) listings on Amazon"
  },
  "macbook-air-m1-2020": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=macbook+air+m1&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=macbookairm12020&toolid=10001&mkevt=1",
-  "label": "Search used M1 MacBook Air (2020) listings on eBay"
+  "label": "Search used M1 MacBook Air (2020) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Apple%20MacBook%20Air%20%28M1%2C%202020%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Apple MacBook Air (M1, 2020) listings on Amazon"
  },
  "acer-swift-3": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=acer+swift+3+sf314&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=acerswift3&toolid=10001&mkevt=1",
-  "label": "Search used Acer Swift 3 (SF314) listings on eBay"
+  "label": "Search used Acer Swift 3 (SF314) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Acer%20Swift%203%20%2814-inch%2C%20SF314%20series%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Acer Swift 3 (14-inch, SF314 series) listings on Amazon"
  },
  "dell-latitude-7440": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=dell+latitude+7440&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=delllatitude7440&toolid=10001&mkevt=1",
-  "label": "Search used Dell Latitude 7440 listings on eBay"
+  "label": "Search used Dell Latitude 7440 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Dell%20Latitude%207440%20%282023%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Dell Latitude 7440 (2023) listings on Amazon"
  },
  "lenovo-thinkpad-p14s": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+p14s&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadp14s&toolid=10001&mkevt=1",
-  "label": "Search used ThinkPad P14s listings on eBay"
+  "label": "Search used ThinkPad P14s listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20ThinkPad%20P14s%20%28Gen%202%20and%20other%20generations%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo ThinkPad P14s (Gen 2 and other generations) listings on Amazon"
  },
  "dell-latitude-7350-detachable": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=dell+latitude+7350+detachable&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=delllatitude7350detachable&toolid=10001&mkevt=1",
-  "label": "Search used Dell Latitude 7350 Detachable listings on eBay"
+  "label": "Search used Dell Latitude 7350 Detachable listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Dell%20Latitude%207350%20Detachable%20%28Intel%2C%202-in-1%20tablet%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Dell Latitude 7350 Detachable (Intel, 2-in-1 tablet) listings on Amazon"
  },
  "macbook-air-m3": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=macbook+air+m3&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=macbookairm3&toolid=10001&mkevt=1",
-  "label": "Search used M3 MacBook Air listings on eBay"
+  "label": "Search used M3 MacBook Air listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Apple%20MacBook%20Air%20%28M3%2C%202024%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Apple MacBook Air (M3, 2024) listings on Amazon"
  },
  "lenovo-thinkpad-x1-carbon": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+x1+carbon&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadx1carbon&toolid=10001&mkevt=1",
-  "label": "Search used ThinkPad X1 Carbon listings on eBay"
+  "label": "Search used ThinkPad X1 Carbon listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20ThinkPad%20X1%20Carbon%20%28Gen%203%20through%20Gen%2013%20Aura%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo ThinkPad X1 Carbon (Gen 3 through Gen 13 Aura) listings on Amazon"
  },
  "framework-laptop-12": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=framework+laptop+12&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=frameworklaptop12&toolid=10001&mkevt=1",
-  "label": "Search used Framework Laptop 12 listings on eBay"
+  "label": "Search used Framework Laptop 12 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Framework%20Laptop%2012%20%2813th%20Gen%20Intel%2C%202-in-1%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Framework Laptop 12 (13th Gen Intel, 2-in-1) listings on Amazon"
  },
  "lenovo-thinkpad-e14": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+e14&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpade14&toolid=10001&mkevt=1",
-  "label": "Search used ThinkPad E14 listings on eBay"
+  "label": "Search used ThinkPad E14 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20ThinkPad%20E14%20%28Gen%203%20and%20Gen%206%20reports%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo ThinkPad E14 (Gen 3 and Gen 6 reports) listings on Amazon"
  },
  "hp-elitebook-840": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=hp+elitebook+840&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=hpelitebook840&toolid=10001&mkevt=1",
-  "label": "Search used HP EliteBook 840 listings on eBay"
+  "label": "Search used HP EliteBook 840 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=HP%20EliteBook%20840%20%28G3%2C%20G4%2C%20G7%20and%20G8%20reports%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search HP EliteBook 840 (G3, G4, G7 and G8 reports) listings on Amazon"
  },
  "lenovo-yoga": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=lenovo+yoga+-snapdragon&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovoyoga&toolid=10001&mkevt=1",
-  "label": "Search used Lenovo Yoga listings on eBay"
+  "label": "Search used Lenovo Yoga listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20Yoga%20%28Intel%2Fx86%20models%3A%20Yoga%202%20Pro%2C%202014%20Yoga%2C%20Yoga%209%20and%20others%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo Yoga (Intel/x86 models: Yoga 2 Pro, 2014 Yoga, Yoga 9 and others) listings on Amazon"
  },
  "hp-elitebook-830": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=hp+elitebook+830&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=hpelitebook830&toolid=10001&mkevt=1",
-  "label": "Search used HP EliteBook 830 listings on eBay"
+  "label": "Search used HP EliteBook 830 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=HP%20EliteBook%20830%20%28G6%2C%20G8%20and%20x360%20830%20G10%20reports%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search HP EliteBook 830 (G6, G8 and x360 830 G10 reports) listings on Amazon"
  },
  "hp-elitebook-860-850": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=hp+elitebook+(860,850)&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=hpelitebook860850&toolid=10001&mkevt=1",
-  "label": "Search used HP EliteBook 860 and 850 listings on eBay"
+  "label": "Search used HP EliteBook 860 and 850 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=HP%20EliteBook%20860%20G9%20and%20850%20%2815-16%20inch%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search HP EliteBook 860 G9 and 850 (15-16 inch) listings on Amazon"
  },
  "lenovo-thinkpad-x13": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=thinkpad+x13+-x13s+-yoga&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadx13&toolid=10001&mkevt=1",
-  "label": "Search used ThinkPad X13 listings on eBay"
+  "label": "Search used ThinkPad X13 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20ThinkPad%20X13%20%28Gen%201%20Intel%2FAMD%20and%20Gen%206%20AMD%20reports%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo ThinkPad X13 (Gen 1 Intel/AMD and Gen 6 AMD reports) listings on Amazon"
  },
  "asus-vivobook-s": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=asus+vivobook+s+laptop&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=asusvivobooks&toolid=10001&mkevt=1",
-  "label": "Search used ASUS Vivobook S listings on eBay"
+  "label": "Search used ASUS Vivobook S listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=ASUS%20Vivobook%20S%20%28x86%20models%3A%20S%2014%20Intel%20Lunar%20Lake%2C%20S%2015%2C%20S%2016%20M3607HA%20reports%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search ASUS Vivobook S (x86 models: S 14 Intel Lunar Lake, S 15, S 16 M3607HA reports) listings on Amazon"
  },
  "hp-omnibook-16": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=hp+omnibook+16&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=hpomnibook16&toolid=10001&mkevt=1",
-  "label": "Search used HP OmniBook 16 listings on eBay"
+  "label": "Search used HP OmniBook 16 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=HP%20OmniBook%2016%20%2816-inch%3B%20generation%20not%20stated%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search HP OmniBook 16 (16-inch; generation not stated) listings on Amazon"
  },
  "asus-rog-flow-z13-gz302ea": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=asus+rog+flow+z13+gz302ea&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=asusrogflowz13gz302ea&toolid=10001&mkevt=1",
-  "label": "Search used ASUS ROG Flow Z13 (GZ302EA) listings on eBay"
+  "label": "Search used ASUS ROG Flow Z13 (GZ302EA) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=ASUS%20ROG%20Flow%20Z13%20%28GZ302EA%2C%202025%2C%20Ryzen%20AI%20MAX%2B%20395%2C%202-in-1%20tablet%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search ASUS ROG Flow Z13 (GZ302EA, 2025, Ryzen AI MAX+ 395, 2-in-1 tablet) listings on Amazon"
  },
  "razer-blade-18-2023": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=razer+blade+18+2023&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=razerblade182023&toolid=10001&mkevt=1",
-  "label": "Search used Razer Blade 18 (2023) listings on eBay"
+  "label": "Search used Razer Blade 18 (2023) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Razer%20Blade%2018%20%282023%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Razer Blade 18 (2023) listings on Amazon"
  },
  "macbook-pro-13-2020-intel": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=macbook+pro+13+2020+intel&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=macbookpro132020intel&toolid=10001&mkevt=1",
-  "label": "Search used MacBook Pro 13 2020 Intel listings on eBay"
+  "label": "Search used MacBook Pro 13 2020 Intel listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Apple%20MacBook%20Pro%2013%22%20%282020%2C%20Intel%2C%20MacBookPro16%2C2%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Apple MacBook Pro 13\" (2020, Intel, MacBookPro16,2) listings on Amazon"
  },
  "asus-zenbook-a16-ux3607oa": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=asus+zenbook+a16+ux3607oa&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=asuszenbooka16&toolid=10001&mkevt=1",
-  "label": "Search used ASUS Zenbook A16 UX3607OA listings on eBay"
+  "label": "Search used ASUS Zenbook A16 UX3607OA listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=ASUS%20Zenbook%20A16%20UX3607OA%20%28Snapdragon%20X2%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search ASUS Zenbook A16 UX3607OA (Snapdragon X2) listings on Amazon"
  },
  "asus-zenbook-a14-snapdragon": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=asus+zenbook+a14+snapdragon&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=asuszenbooka14&toolid=10001&mkevt=1",
-  "label": "Search used ASUS Zenbook A14 (Snapdragon) listings on eBay"
+  "label": "Search used ASUS Zenbook A14 (Snapdragon) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=ASUS%20Zenbook%20A14%20UX3407%20%28Snapdragon%20X%20%2F%20X2%20Elite%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search ASUS Zenbook A14 UX3407 (Snapdragon X / X2 Elite) listings on Amazon"
  },
  "dell-latitude-5285": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=dell+latitude+5285&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=delllatitude5285&toolid=10001&mkevt=1",
-  "label": "Search used Dell Latitude 5285 listings on eBay"
+  "label": "Search used Dell Latitude 5285 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Dell%20Latitude%205285%20%282017%2C%2012.3%22%202-in-1%20detachable%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Dell Latitude 5285 (2017, 12.3\" 2-in-1 detachable) listings on Amazon"
  },
  "lg-gram-16": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=lg+gram+16+laptop&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lggram16&toolid=10001&mkevt=1",
-  "label": "Search used LG Gram 16 listings on eBay"
+  "label": "Search used LG Gram 16 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=LG%20Gram%20%2816-inch%3B%2016Z90R%20and%20other%20Intel%20models%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search LG Gram (16-inch; 16Z90R and other Intel models) listings on Amazon"
  },
  "xiaomi-mi-notebook-pro-2017": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=xiaomi+mi+notebook+pro&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=xiaomiminotebookpro2017&toolid=10001&mkevt=1",
-  "label": "Search used Xiaomi Mi Notebook Pro listings on eBay"
+  "label": "Search used Xiaomi Mi Notebook Pro listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Xiaomi%20Mi%20Notebook%20Pro%20%282017%2C%20TM1701%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Xiaomi Mi Notebook Pro (2017, TM1701) listings on Amazon"
  },
  "lenovo-legion-7a-15-ryzen-ai-max": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=lenovo+legion+7a+15&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovolegion7a15&toolid=10001&mkevt=1",
-  "label": "Search used Lenovo Legion 7a 15\" listings on eBay"
+  "label": "Search used Lenovo Legion 7a 15\" listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20Legion%207a%2015%22%20%28Ryzen%20AI%20Max%2B%20392%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo Legion 7a 15\" (Ryzen AI Max+ 392) listings on Amazon"
  },
  "lenovo-thinkpad-t420": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=lenovo+thinkpad+t420&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadt420&toolid=10001&mkevt=1",
-  "label": "Search used Lenovo ThinkPad T420 listings on eBay"
+  "label": "Search used Lenovo ThinkPad T420 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20ThinkPad%20T420&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo ThinkPad T420 listings on Amazon"
  },
  "lenovo-thinkpad-p1-gen-7": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=lenovo+thinkpad+p1+gen+7&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=lenovothinkpadp1gen7&toolid=10001&mkevt=1",
-  "label": "Search used Lenovo ThinkPad P1 Gen 7 listings on eBay"
+  "label": "Search used Lenovo ThinkPad P1 Gen 7 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Lenovo%20ThinkPad%20P1%20Gen%207&tag=wellwaterdeco-20",
+  "amazon_label": "Search Lenovo ThinkPad P1 Gen 7 listings on Amazon"
  },
  "dell-xps-13-plus-9320": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=dell+xps+13+plus+9320&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=dellxps13plus9320&toolid=10001&mkevt=1",
-  "label": "Search used Dell XPS 13 Plus 9320 listings on eBay"
+  "label": "Search used Dell XPS 13 Plus 9320 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Dell%20XPS%2013%20Plus%209320%20%282022%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Dell XPS 13 Plus 9320 (2022) listings on Amazon"
  },
  "surface-laptop-go-1st-gen": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=microsoft+surface+laptop+go+1943&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=surfacelaptopgo1stgen&toolid=10001&mkevt=1",
-  "label": "Search used Microsoft Surface Laptop Go (1st Gen, model 1943) listings on eBay"
+  "label": "Search used Microsoft Surface Laptop Go (1st Gen, model 1943) listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Microsoft%20Surface%20Laptop%20Go%20%281st%20Gen%2C%20model%201943%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Microsoft Surface Laptop Go (1st Gen, model 1943) listings on Amazon"
  },
  "dell-xps-15-9550": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=dell+xps+15+9550&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=dellxps159550&toolid=10001&mkevt=1",
-  "label": "Search used Dell XPS 15 9550 listings on eBay"
+  "label": "Search used Dell XPS 15 9550 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Dell%20XPS%2015%209550%20%282015%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Dell XPS 15 9550 (2015) listings on Amazon"
  },
  "dell-precision-5570": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=dell+precision+5570&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=dellprecision5570&toolid=10001&mkevt=1",
-  "label": "Search used Dell Precision 5570 listings on eBay"
+  "label": "Search used Dell Precision 5570 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Dell%20Precision%205570&tag=wellwaterdeco-20",
+  "amazon_label": "Search Dell Precision 5570 listings on Amazon"
  },
  "macbook-pro-2019-intel": {
   "url": "https://www.ebay.com/sch/i.html?_nkw=macbook+pro+2019+intel&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=macbookpro2019intel&toolid=10001&mkevt=1",
-  "label": "Search used 2019 Intel MacBook Pro listings on eBay"
+  "label": "Search used 2019 Intel MacBook Pro listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Apple%20MacBook%20Pro%20%282019%2C%20Intel%20T2%29&tag=wellwaterdeco-20",
+  "amazon_label": "Search Apple MacBook Pro (2019, Intel T2) listings on Amazon"
  }
 }

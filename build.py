@@ -509,7 +509,7 @@ th,td{border:1px solid #ddd;padding:.45rem;text-align:left;vertical-align:top}th
 .u{color:#888;font-style:italic}.ok{color:#11702f;font-weight:600}.warn{color:#9a5b00;font-weight:600}
 blockquote{border-left:4px solid #ccc;margin:.5rem 0;padding:.25rem .75rem;background:#fff}
 .filters{display:flex;gap:.75rem;flex-wrap:wrap;margin:.75rem 0}input,select{padding:.35rem;font:inherit}
-footer{font-size:.85rem;color:#666}.buy{border:1px solid #ccc;padding:.5rem .75rem;margin:1rem 0}@media(prefers-color-scheme:dark){body{background:#121212;color:#e6e6e6}table,blockquote{background:#1d1d1d}th{background:#262626}th,td{border-color:#333}header a{color:#ccc}}"""
+footer{font-size:.85rem;color:#666}.buy{border:1px solid #ccc;padding:.5rem .75rem;margin:1rem 0}.buy a{display:inline-block;margin:.2rem .45rem .2rem 0;padding:.3rem .65rem;border:1px solid #888;border-radius:4px;text-decoration:none}@media(prefers-color-scheme:dark){body{background:#121212;color:#e6e6e6}table,blockquote{background:#1d1d1d}th{background:#262626}th,td{border-color:#333}header a{color:#ccc}.buy a{border-color:#666;color:#e6e6e6}}"""
 def cls(v): return "u" if v==U else ("ok" if v.startswith("Works") else "warn")
 def cell(v): return f'<span class="{cls(v)}">{html.escape(v)}</span>'
 BASE="https://maxlothorn-7.github.io/linux-laptops/"
@@ -524,30 +524,54 @@ def page(title,body,depth=0,desc="Owner-reported Linux and Omarchy laptop compat
     et=html.escape(ft); ed=html.escape(desc,quote=True); eu=html.escape(BASE+path,quote=True)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="google-site-verification" content="TjpcVWFtCRT0HTAodlyFz_t3EosdQ0vKlujXUvH4IUM" /><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{et}</title><meta name="description" content="{ed}"><link rel="canonical" href="{eu}"><meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}"><meta property="og:title" content="{html.escape(ft,quote=True)}"><meta property="og:description" content="{ed}"><meta property="og:url" content="{eu}"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{html.escape(ft,quote=True)}"><meta name="twitter:description" content="{ed}"><link rel="stylesheet" href="{p}style.css"></head><body>
-<header><h1><a href="{p}index.html">{SITE}</a></h1><nav><a href="{p}index.html">Table</a> \u00b7 <a href="{p}guides/index.html">Buyer guides</a> \u00b7 <a href="{p}about.html">About &amp; method</a> \u00b7 <a href="{p}submit.html">Submit a report</a></nav></header>
-<main>{body}</main><footer>Every claim links to a public owner report. \u201cunknown\u201d means no report found yet, not \u201cbroken\u201d.</footer><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "a672c8bbb0704c30b4d89dbf8ba579fe"}}'></script></body></html>"""
+<header><h1><a href="{p}index.html">{SITE}</a></h1><nav><a href="{p}index.html">Table</a> \u00b7 <a href="{p}guides/index.html">Buyer guides</a> \u00b7 <a href="{p}about.html">About &amp; method</a> \u00b7 <a href="{p}privacy.html">Privacy</a> \u00b7 <a href="{p}submit.html">Submit a report</a></nav></header>
+<main>{body}</main><footer>Every claim links to a public owner report. \u201cunknown\u201d means no report found yet, not \u201cbroken\u201d. \u00b7 <a href="{p}privacy.html">Privacy</a></footer><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "a672c8bbb0704c30b4d89dbf8ba579fe"}}'></script></body></html>"""
 import json
 from guides import GUIDES
 DISCLOSURE="As an eBay Partner Network affiliate, I may earn a commission from qualifying purchases."
+AMAZON_DISCLOSURE="As an Amazon Associate I earn from qualifying purchases."
+AFF_HOSTS=("ebay.com","ebay.us","amazon.com")
+def aff_host(u):
+    if not isinstance(u,str) or not u.startswith("https://"): return ""
+    parts=u.split("/")
+    return parts[2].lower().split(":")[0] if len(parts)>2 else ""
+def aff_ok(u, hosts=AFF_HOSTS):
+    host=aff_host(u)
+    return bool(host) and any(host==h or host.endswith("."+h) for h in hosts)
 AFF={}
 if os.path.exists("affiliate_links.json"):
-    for s,v in json.load(open("affiliate_links.json")).items():
-        u=v.get("url","")
-        if u.startswith("https://") and any(u.split("/")[2].endswith(h) for h in ("ebay.com","ebay.us")): AFF[s]=v
+    raw=json.load(open("affiliate_links.json"))
+    if isinstance(raw, dict):
+        for s,v in raw.items():
+            if not isinstance(v, dict): continue
+            u=v.get("url","")
+            au=v.get("amazon_url") or ""
+            if aff_ok(u) or aff_ok(au, ("amazon.com",)): AFF[s]=v
 def guidelink(d):
     g=[x for x in GUIDES if any(d["slug"].startswith(r) for r in x["related"])]
     return "".join(f'<p>See also: <a href="../guides/{x["slug"]}.html">{html.escape(x["title"])}</a></p>' for x in g)
+def buy_anchor(url, label):
+    return f'<a href="{html.escape(url, quote=True)}" rel="sponsored nofollow noopener">{html.escape(label)}</a>'
 def buybox(d):
     v=AFF.get(d["slug"])
     if not v or d["overall"].startswith("Experimental"): return ""
-    return f'<div class="buy"><p><a href="{html.escape(v["url"],quote=True)}" rel="sponsored nofollow noopener">{html.escape(v.get("label","Search used listings on eBay"))}</a></p><p><small>{DISCLOSURE} We don\'t check listings; confirm the exact model and variant before buying. Affiliate links never change a compatibility status.</small></p></div>'
+    links=[]
+    u=v.get("url") or ""
+    if aff_ok(u):
+        default="Search used listings on eBay" if aff_ok(u, ("ebay.com","ebay.us")) else "Search listings on Amazon"
+        links.append(buy_anchor(u, v.get("label") or default))
+    au=v.get("amazon_url") or ""
+    if aff_ok(au, ("amazon.com",)):
+        links.append(buy_anchor(au, v.get("amazon_label") or "Search listings on Amazon"))
+    if not links: return ""
+    return f'<div class="buy"><p>{" ".join(links)}</p><p><small>{DISCLOSURE} {AMAZON_DISCLOSURE} We don\'t check listings; confirm the exact model and variant before buying. Affiliate links never change a compatibility status.</small></p></div>'
 os.makedirs("laptops",exist_ok=True)
 os.makedirs("guides",exist_ok=True)
 open("style.css","w").write(CSS)
 rows=""
 for d in DATA:
     rows+=f'<tr data-distro="{html.escape(d["distro"].lower())}" data-text="{html.escape((d["name"]+" "+d["overall"]).lower())}"><td><a href="laptops/{d["slug"]}.html">{html.escape(d["name"])}</a></td><td>{html.escape(d["distro"])}</td><td>{cell(d["overall"])}</td>'+"".join(f"<td>{cell(d[k])}</td>" for k,_ in COLS)+f'<td>{len(d["reports"])}</td></tr>\n'
-home=f"""<p>Owner reports of how specific laptops run <strong>Omarchy</strong> and other Linux setups. Each row links to its sources. Small and early: {len(DATA)} models so far, collected from owners, not tested by us. <a href="guides/index.html">Buyer guides</a>: used ThinkPads, Intel MacBooks, Surface.</p>
+home=f"""<p>Owner reports of how specific laptops run <strong>Omarchy</strong> and other Linux setups. Each row links to its sources. Small and early: {len(DATA)} models so far, collected from owners, not tested by us. <a href="guides/index.html">Buyer guides</a>: used ThinkPads, Intel MacBooks, Surface, budget used laptops, business-laptop comparison, Apple silicon MacBooks.</p>
 <div class="filters"><label>Search <input id="q" placeholder="e.g. lenovo"></label>
 <label>Setup <select id="d"><option value="">All</option><option value="omarchy" selected>Omarchy (any)</option></select></label>
 <label>Status <select id="s"><option value="">All</option><option value="works">Works</option><option value="experimental">Experimental</option></select></label></div>
@@ -573,23 +597,34 @@ about="""<h2>About &amp; methodology</h2><p>This site collects <em>public, first
 <ul><li>Every compatibility claim links to its source. We don't test hardware ourselves (yet).</li><li>“Unknown” means nobody has reported on it yet. It doesn't mean the feature is broken.</li>
 <li>Overall status follows the report: <em>Works</em>, <em>Works (minor fix)</em>, <em>Experimental</em>, or <em>Problems</em>.</li><li>Quotes are copied word for word. Reports are dated, and newer kernels and Omarchy releases can change results.</li>
 <li>Corrections are welcome via the <a href="submit.html">submit page</a>.</li></ul>
-<h2>Affiliate disclosure</h2><p>"""+DISCLOSURE+""" Some laptop pages and buyer guides may include an eBay link marked with this notice. Owner reports stay free to read, and affiliate links never change a compatibility status.</p>
-<p>Not affiliated with Omarchy, Basecamp, or any laptop manufacturer.</p>"""
+<h2>Affiliate disclosure</h2><p>"""+DISCLOSURE+""" """+AMAZON_DISCLOSURE+""" Some laptop pages and buyer guides may include eBay and Amazon links marked with this notice. Owner reports stay free to read, and affiliate links never change a compatibility status.</p>
+<p>Not affiliated with Omarchy, Basecamp, or any laptop manufacturer. See the <a href="privacy.html">privacy policy</a>.</p>"""
 open("about.html","w").write(page("About",about,full_title="About and method: how this Linux laptop list is sourced",desc="How the list works: public first-hand owner reports only, every claim linked to its source, and unknown means nobody has reported yet.",path="about.html"))
+privacy="""<h2>Privacy policy</h2>
+<p>This site is a static directory of public owner reports. We do not sell personal data.</p>
+<ul>
+<li><strong>Affiliate links.</strong> Some pages include eBay Partner Network and Amazon Associates search links. If you follow one of those links, eBay or Amazon may set their own cookies and collect data under their privacy policies. We do not receive your name, email, or payment details from those sites.</li>
+<li><strong>Analytics.</strong> We use Cloudflare Web Analytics, a privacy-friendly service that reports aggregate page views. It does not use cookies to track you across sites, and we do not use it to identify individual visitors.</li>
+<li><strong>No accounts.</strong> There is no login, newsletter, or comment form on this site. Submitting a report happens on GitHub, which has its own privacy policy.</li>
+<li><strong>Contact.</strong> Questions about a listing or a report can be opened as a <a href="https://github.com/MaxLoThorn-7/linux-laptops/issues/new">GitHub issue</a>.</li>
+</ul>
+<p>See also <a href="about.html">About &amp; method</a> for the affiliate disclosure.</p>"""
+open("privacy.html","w").write(page("Privacy",privacy,full_title="Privacy policy: affiliate links and analytics",desc="How this site handles affiliate links to eBay and Amazon, and privacy-friendly Cloudflare Web Analytics. No cookies for tracking and no personal data sold.",path="privacy.html"))
 submit="""<h2>Submit your report</h2><p>Own a laptop running Omarchy or another Linux setup? Send us:</p><ol>
 <li>Exact model (and CPU/GPU variant)</li><li>Distro and version (e.g. Omarchy 3.6), kernel if known</li>
 <li>For each item, say works / needed a fix / broken / not tested: Wi-Fi, Bluetooth, suspend/resume, camera, audio, internal display, external displays, battery life, fingerprint</li>
 <li>Any fixes you applied</li><li>Optionally, a public link (X post, Reddit, blog) we can cite</li></ol>
-<p><strong>Email:</strong> <a href="mailto:REPLACE_ME@example.com?subject=Laptop%20report">REPLACE_ME@example.com</a> (placeholder)<br><strong>GitHub issues:</strong> coming soon (placeholder)</p>
+<p><strong>GitHub issues:</strong> <a href="https://github.com/MaxLoThorn-7/linux-laptops/issues/new">Open a new issue on GitHub</a></p>
 <p>We only publish what you report. Anything you don't mention stays “unknown”.</p>"""
 open("submit.html","w").write(page("Submit a report",submit,full_title="Submit a Linux laptop report: what to include",desc="Own a laptop running Omarchy or another Linux setup? Here is what to send us: exact model, distro, and what works or needed a fix.",path="submit.html"))
 gi="<h2>Buyer guides</h2><p>Each guide collects the owner reports for one family of laptops, with sources. We haven't tested these machines.</p><ul>"+"".join(f'<li><a href="{g["slug"]}.html">{html.escape(g["title"])}</a>: {html.escape(g["desc"])}</li>' for g in GUIDES)+"</ul>"
-open("guides/index.html","w").write(page("Buyer guides",gi,1,desc="Buyer guides built from public owner reports of Omarchy on used ThinkPads, Intel MacBooks and Microsoft Surface devices.",path="guides/index.html",full_title="Buyer guides: used laptops for Omarchy, from owner reports"))
+open("guides/index.html","w").write(page("Buyer guides",gi,1,desc="Buyer guides built from public owner reports of Omarchy on used ThinkPads, Intel MacBooks, Microsoft Surface devices, budget used laptops, business laptops, and Apple silicon MacBooks.",path="guides/index.html",full_title="Buyer guides: used laptops for Omarchy, from owner reports"))
 for g in GUIDES:
     open(f"guides/{g['slug']}.html","w").write(page(g["title"],g["body"],1,desc=g["desc"],path=f"guides/{g['slug']}.html",full_title=g["title"]))
 print("built",len(DATA),"guides",len(GUIDES),"aff",len(AFF))
 
-# sitemap
+# sitemap, robots
 BASE="https://maxlothorn-7.github.io/linux-laptops/"
-urls=["", "about.html", "submit.html", "guides/index.html"]+[f"guides/{g['slug']}.html" for g in GUIDES]+[f"laptops/{d['slug']}.html" for d in DATA]
+urls=["", "about.html", "privacy.html", "submit.html", "guides/index.html"]+[f"guides/{g['slug']}.html" for g in GUIDES]+[f"laptops/{d['slug']}.html" for d in DATA]
 open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>{BASE}{u}</loc></url>\n" for u in urls)+"</urlset>\n")
+open("robots.txt","w").write("User-agent: *\nAllow: /\nSitemap: https://maxlothorn-7.github.io/linux-laptops/sitemap.xml\n")
