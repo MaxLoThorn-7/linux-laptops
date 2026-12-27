@@ -310,5 +310,11 @@
   "label": "Search used 2019 Intel MacBook Pro listings on eBay",
   "amazon_url": "https://www.amazon.com/s?k=Apple%20MacBook%20Pro%20%282019%2C%20Intel%20T2%29&tag=wellwaterdeco-20",
   "amazon_label": "Search Apple MacBook Pro (2019, Intel T2) listings on Amazon"
+ },
+ "dell-g15-5510": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=dell+g15+5510&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=dellg155510&toolid=10001&mkevt=1",
+  "label": "Search used Dell G15 5510 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Dell%20G15%205510&tag=wellwaterdeco-20",
+  "amazon_label": "Search Dell G15 5510 listings on Amazon"
  }
 }

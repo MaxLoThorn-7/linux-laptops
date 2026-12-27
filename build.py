@@ -500,6 +500,11 @@ dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel,
    "“installed omarchy on 2019. macbook pro - fresh new installation from usb stick - installation done in 56 sec, impressive, then it took me 3h to enable wifi :) but it works now” (excerpt)"),
    ("Fredrik Sudmann (@fsudmann) on X, 2026-11-09","https://x.com/fsudmann/status/2119899039017943379",
    "“Took a little while to get Omarchy running properly on my 2019 Macbook Pro, but got there in the end. For some reason, I had to get the wifi driver manually from Apple. Other than that, smooth as always.”")]),
+ dict(slug="dell-g15-5510",name="Dell G15 5510 (2021)",distro="Omarchy",overall="Works",
+  wifi=U,suspend=U,camera=U,audio=U,display=U,battery=U,
+  summary="One owner on X reports Omarchy on a 2021 Dell G15 5510 runs better than anything they have had on it so far, including Windows 11, openSUSE and Pop!_OS. The report does not cover Wi-Fi, suspend, camera, audio, display or battery life, so those stay unknown.",
+  reports=[("@jtrag on X, 2026-12-26","https://x.com/jtrag/status/2136860850078314857",
+   "\u201c2021 Dell G15 5510 and it runs better than anything I've had on it so far, including Windows 11, openSUSE, and Pop OS. So much fun too! Omarchy is great!\u201d (reply to @OmarchyUpdates asking what people run Omarchy on)")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
