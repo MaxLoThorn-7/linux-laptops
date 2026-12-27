@@ -1,5 +1,5 @@
 # Plain-Python static generator. Edit DATA, run `python3 build.py`.
-import html, os
+import html, json, os
 U="unknown"
 DATA=[
  dict(slug="lenovo-x9-15p",name="Lenovo X9-15p",distro="Omarchy",overall="Works (minor fix)",
@@ -518,15 +518,21 @@ def clip(t,n=155):
     t=" ".join(t.split())
     if len(t)<=n: return t
     return t[:n-1].rsplit(" ",1)[0].rstrip(",;:. ")+"\u2026"
-def page(title,body,depth=0,desc="Owner-reported Linux and Omarchy laptop compatibility, with sources.",path="",full_title=None):
+def jsonld_html(obj):
+    payload=json.dumps(obj,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c")
+    return f'<script type="application/ld+json">{payload}</script>'
+def breadcrumbs(items):
+    return {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+        {"@type":"ListItem","position":i+1,"name":name,"item":url} for i,(name,url) in enumerate(items)]}
+def page(title,body,depth=0,desc="Owner-reported Linux and Omarchy laptop compatibility, with sources.",path="",full_title=None,jsonld=None):
     p="../"*depth
     ft=full_title or f"{title} \u00b7 {SITE}"
     et=html.escape(ft); ed=html.escape(desc,quote=True); eu=html.escape(BASE+path,quote=True)
+    ld=jsonld_html(jsonld) if jsonld is not None else ""
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="google-site-verification" content="TjpcVWFtCRT0HTAodlyFz_t3EosdQ0vKlujXUvH4IUM" /><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{et}</title><meta name="description" content="{ed}"><link rel="canonical" href="{eu}"><meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}"><meta property="og:title" content="{html.escape(ft,quote=True)}"><meta property="og:description" content="{ed}"><meta property="og:url" content="{eu}"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{html.escape(ft,quote=True)}"><meta name="twitter:description" content="{ed}"><link rel="stylesheet" href="{p}style.css"></head><body>
+<title>{et}</title><meta name="description" content="{ed}"><link rel="canonical" href="{eu}"><meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}"><meta property="og:title" content="{html.escape(ft,quote=True)}"><meta property="og:description" content="{ed}"><meta property="og:url" content="{eu}"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{html.escape(ft,quote=True)}"><meta name="twitter:description" content="{ed}">{ld}<link rel="stylesheet" href="{p}style.css"></head><body>
 <header><h1><a href="{p}index.html">{SITE}</a></h1><nav><a href="{p}index.html">Table</a> \u00b7 <a href="{p}guides/index.html">Buyer guides</a> \u00b7 <a href="{p}about.html">About &amp; method</a> \u00b7 <a href="{p}privacy.html">Privacy</a> \u00b7 <a href="{p}submit.html">Submit a report</a></nav></header>
 <main>{body}</main><footer>Every claim links to a public owner report. \u201cunknown\u201d means no report found yet, not \u201cbroken\u201d. \u00b7 <a href="{p}privacy.html">Privacy</a></footer><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "a672c8bbb0704c30b4d89dbf8ba579fe"}}'></script></body></html>"""
-import json
 from guides import GUIDES
 DISCLOSURE="As an eBay Partner Network affiliate, I may earn a commission from qualifying purchases."
 AMAZON_DISCLOSURE="As an Amazon Associate I earn from qualifying purchases."
@@ -571,7 +577,7 @@ open("style.css","w").write(CSS)
 rows=""
 for d in DATA:
     rows+=f'<tr data-distro="{html.escape(d["distro"].lower())}" data-text="{html.escape((d["name"]+" "+d["overall"]).lower())}"><td><a href="laptops/{d["slug"]}.html">{html.escape(d["name"])}</a></td><td>{html.escape(d["distro"])}</td><td>{cell(d["overall"])}</td>'+"".join(f"<td>{cell(d[k])}</td>" for k,_ in COLS)+f'<td>{len(d["reports"])}</td></tr>\n'
-home=f"""<p>Owner reports of how specific laptops run <strong>Omarchy</strong> and other Linux setups. Each row links to its sources. Small and early: {len(DATA)} models so far, collected from owners, not tested by us. <a href="guides/index.html">Buyer guides</a>: used ThinkPads, Intel MacBooks, Surface, budget used laptops, business-laptop comparison, Apple silicon MacBooks.</p>
+home=f"""<p>Owner reports of how specific laptops run <strong>Omarchy</strong> and other Linux setups. Each row links to its sources. Small and early: {len(DATA)} models so far, collected from owners, not tested by us. <a href="guides/index.html">Buyer guides</a>: used ThinkPads, Intel MacBooks, Surface, budget used laptops, business-laptop comparison, Apple silicon MacBooks, Windows 10 revivals, repairable and upgradeable laptops.</p>
 <div class="filters"><label>Search <input id="q" placeholder="e.g. lenovo"></label>
 <label>Setup <select id="d"><option value="">All</option><option value="omarchy" selected>Omarchy (any)</option></select></label>
 <label>Status <select id="s"><option value="">All</option><option value="works">Works</option><option value="experimental">Experimental</option></select></label></div>
@@ -580,8 +586,13 @@ home=f"""<p>Owner reports of how specific laptops run <strong>Omarchy</strong> a
 <script>const q=document.getElementById('q'),d=document.getElementById('d'),s=document.getElementById('s');
 function f(){{let c=0;for(const r of document.querySelectorAll('#t tbody tr')){{const ok=r.dataset.text.includes(q.value.toLowerCase())&&r.dataset.distro.includes(d.value)&&r.dataset.text.includes(s.value);r.hidden=!ok;c+=ok}}document.getElementById('n').textContent=c+' model(s) shown';}}
 [q,d,s].forEach(e=>e.addEventListener('input',f));f();</script>"""
+home_desc=f"Owner-reported compatibility for {len(DATA)} laptops running Omarchy and other Linux setups. Wi-Fi, suspend, audio and more, each row linked to a public source."
+home_ld=[
+ {"@context":"https://schema.org","@type":"WebSite","name":SITE,"url":BASE,"description":home_desc},
+ {"@context":"https://schema.org","@type":"ItemList","name":"Linux laptop compatibility table","numberOfItems":len(DATA),
+  "itemListElement":[{"@type":"ListItem","position":i+1,"url":BASE+f"laptops/{d['slug']}.html","name":d["name"]} for i,d in enumerate(DATA)]}]
 open("index.html","w").write(page("Compatibility table",home,full_title="Linux laptop compatibility table: owner reports for Omarchy and Linux",
-  desc=f"Owner-reported compatibility for {len(DATA)} laptops running Omarchy and other Linux setups. Wi-Fi, suspend, audio and more, each row linked to a public source.",path=""))
+  desc=home_desc,path="",jsonld=home_ld))
 for d in DATA:
     rep="".join(f'<h3><a href="{u}">{html.escape(t)}</a></h3><blockquote>{html.escape(q)}</blockquote>' for t,u,q in d["reports"])
     tbl="".join(f"<tr><th>{n}</th><td>{cell(d[k])}</td></tr>" for k,n in COLS)
@@ -591,8 +602,16 @@ for d in DATA:
     first=d["summary"].split(". ")[0].rstrip(".")+"."
     ds="Omarchy" if d["distro"].startswith("Omarchy") else d["distro"].split(" (")[0]
     ldesc=clip(f'{d["name"]} on {ds}: {d["overall"]}. {first}')
-    open(f"laptops/{d['slug']}.html","w").write(page(d["name"],body,1,desc=ldesc,path=f"laptops/{d['slug']}.html",
-      full_title=f'{d["name"]} on {ds}: owner reports'))
+    lpath=f"laptops/{d['slug']}.html"
+    lurl=BASE+lpath
+    laptop_ld=[
+     {"@context":"https://schema.org","@type":"TechArticle","headline":f'{d["name"]} on {ds}: owner reports',
+      "description":ldesc,"url":lurl,"mainEntityOfPage":lurl,"dateModified":"2026-12-27",
+      "author":{"@type":"Organization","name":SITE},"publisher":{"@type":"Organization","name":SITE},
+      "about":{"@type":"Product","name":d["name"]}},
+     breadcrumbs([("Home",BASE),(d["name"],lurl)])]
+    open(lpath,"w").write(page(d["name"],body,1,desc=ldesc,path=lpath,
+      full_title=f'{d["name"]} on {ds}: owner reports',jsonld=laptop_ld))
 about="""<h2>About &amp; methodology</h2><p>This site collects <em>public, first-hand owner reports</em> of how laptops run Omarchy and other Linux setups.</p>
 <ul><li>Every compatibility claim links to its source. We don't test hardware ourselves (yet).</li><li>“Unknown” means nobody has reported on it yet. It doesn't mean the feature is broken.</li>
 <li>Overall status follows the report: <em>Works</em>, <em>Works (minor fix)</em>, <em>Experimental</em>, or <em>Problems</em>.</li><li>Quotes are copied word for word. Reports are dated, and newer kernels and Omarchy releases can change results.</li>
@@ -618,9 +637,23 @@ submit="""<h2>Submit your report</h2><p>Own a laptop running Omarchy or another 
 <p>We only publish what you report. Anything you don't mention stays “unknown”.</p>"""
 open("submit.html","w").write(page("Submit a report",submit,full_title="Submit a Linux laptop report: what to include",desc="Own a laptop running Omarchy or another Linux setup? Here is what to send us: exact model, distro, and what works or needed a fix.",path="submit.html"))
 gi="<h2>Buyer guides</h2><p>Each guide collects the owner reports for one family of laptops, with sources. We haven't tested these machines.</p><ul>"+"".join(f'<li><a href="{g["slug"]}.html">{html.escape(g["title"])}</a>: {html.escape(g["desc"])}</li>' for g in GUIDES)+"</ul>"
-open("guides/index.html","w").write(page("Buyer guides",gi,1,desc="Buyer guides built from public owner reports of Omarchy on used ThinkPads, Intel MacBooks, Microsoft Surface devices, budget used laptops, business laptops, and Apple silicon MacBooks.",path="guides/index.html",full_title="Buyer guides: used laptops for Omarchy, from owner reports"))
+gi_desc="Buyer guides built from public owner reports of Omarchy on used ThinkPads, Intel MacBooks, Microsoft Surface devices, budget used laptops, business laptops, Apple silicon MacBooks, Windows 10 machines, and repairable or upgradeable laptops."
+gi_url=BASE+"guides/index.html"
+gi_ld=[
+ {"@context":"https://schema.org","@type":"Article","headline":"Buyer guides: used laptops for Omarchy, from owner reports",
+  "description":gi_desc,"url":gi_url,"mainEntityOfPage":gi_url,"dateModified":"2026-12-27",
+  "author":{"@type":"Organization","name":SITE},"publisher":{"@type":"Organization","name":SITE}},
+ breadcrumbs([("Home",BASE),("Buyer guides",gi_url)])]
+open("guides/index.html","w").write(page("Buyer guides",gi,1,desc=gi_desc,path="guides/index.html",full_title="Buyer guides: used laptops for Omarchy, from owner reports",jsonld=gi_ld))
 for g in GUIDES:
-    open(f"guides/{g['slug']}.html","w").write(page(g["title"],g["body"],1,desc=g["desc"],path=f"guides/{g['slug']}.html",full_title=g["title"]))
+    gpath=f"guides/{g['slug']}.html"
+    gurl=BASE+gpath
+    g_ld=[
+     {"@context":"https://schema.org","@type":"Article","headline":g["title"],"description":g["desc"],
+      "url":gurl,"mainEntityOfPage":gurl,"dateModified":"2026-12-27",
+      "author":{"@type":"Organization","name":SITE},"publisher":{"@type":"Organization","name":SITE}},
+     breadcrumbs([("Home",BASE),("Buyer guides",gi_url),(g["title"],gurl)])]
+    open(gpath,"w").write(page(g["title"],g["body"],1,desc=g["desc"],path=gpath,full_title=g["title"],jsonld=g_ld))
 print("built",len(DATA),"guides",len(GUIDES),"aff",len(AFF))
 
 # sitemap, robots

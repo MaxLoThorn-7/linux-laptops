@@ -2,7 +2,7 @@
 import html, json, os
 NOTE=('<p><em>These guides collect public owner reports. We haven\'t tested these machines ourselves. '
  '"Unknown" means nobody has reported on that part yet, not that it fails. A "works" report means one owner said it worked for them, '
- 'not that every feature is confirmed. Reports are dated; newer releases can change results. Last reviewed: Dec 26, 2026.</em></p>')
+ 'not that every feature is confirmed. Reports are dated; newer releases can change results. Last reviewed: Dec 27, 2026.</em></p>')
 def X(u,t="source"): return f'<a href="{u}">{t}</a>'
 def L(slug,t): return f'<a href="../laptops/{slug}.html">{t}</a>'
 def G(slug,t): return f'<a href="{slug}.html">{t}</a>'
@@ -57,7 +57,8 @@ dict(slug="used-thinkpads",title="Used ThinkPads on Omarchy: what owners report"
 <li>A report covers the exact model the owner named. A T480 and a T480s are different laptops, and the T14 and T14s generations come in Intel and AMD versions. We don't carry a report over to a model or version nobody has reported on.</li>
 <li>The T480 has the most reports here (three) and one documented quirk with dual batteries. Its Wi-Fi and suspend are still unreported.</li>
 <li>The X200 report is from a pre-release build on an 18-year-old machine, so we mark it experimental.</li>
-<li>For a side-by-side of ThinkPads with Latitudes and EliteBooks, see {G("thinkpad-vs-latitude-vs-elitebook","ThinkPad vs Dell Latitude vs HP EliteBook for Omarchy")}.</li></ul>
+<li>For a side-by-side of ThinkPads with Latitudes and EliteBooks, see {G("thinkpad-vs-latitude-vs-elitebook","ThinkPad vs Dell Latitude vs HP EliteBook for Omarchy")}.</li>
+<li>If the ThinkPad is still on Windows 10, see {G("windows-10-to-omarchy","Reviving Windows 10 Laptops with Omarchy")}. For Framework models and the few upgrade-related owner notes on this list, see {G("repairable-linux-laptops","Repairable &amp; Upgradeable Laptops for Omarchy")}.</li></ul>
 <h3>General used-laptop checks (general advice, not from these reports)</h3><ul>
 <li>Ask the seller for the battery's health or wear figure. Battery wear differs from unit to unit; the T490s owner reported 90% on theirs.</li>
 <li>Ask whether a BIOS/supervisor password is set. Former business laptops sometimes arrive locked.</li>
@@ -76,7 +77,8 @@ dict(slug="intel-macbooks",title="Old Intel MacBooks on Omarchy: what owners rep
 <h3>Reading these reports</h3><ul>
 <li>The 2016 Touch Bar owner warns they skipped keeping Apple's EFI partition; read the install notes before wiping the drive.</li>
 <li>The 2019 reports cover Intel T2 MacBook Pros, including a 16-inch model and a 13-inch 2018/2019 machine. The 2020 report is only the model the owner named, MacBookPro16,2 (13-inch, four Thunderbolt ports, T2 chip). We have no reports for 2017, or for other 2020 Intel MacBook Pro variants.</li>
-<li>Apple silicon Macs are separate and use Omarchy's newer native support: see {G("apple-silicon-macbooks","Apple Silicon MacBooks on Omarchy")}, plus the {L("macbook-air-m1-2020","M1 MacBook Air")} and {L("macbook-pro-m1-2020","M1 MacBook Pro")} pages.</li></ul>
+<li>Apple silicon Macs are separate and use Omarchy's newer native support: see {G("apple-silicon-macbooks","Apple Silicon MacBooks on Omarchy")}, plus the {L("macbook-air-m1-2020","M1 MacBook Air")} and {L("macbook-pro-m1-2020","M1 MacBook Pro")} pages.</li>
+<li>If an older Intel Mac is the machine you still have, see {G("windows-10-to-omarchy","Reviving Windows 10 Laptops with Omarchy")}.</li></ul>
 <h3>Checks before buying a used Intel Mac (Apple's documentation)</h3><ul>
 <li>Ask whether a firmware password is set. On an Intel Mac it blocks starting up from any disk other than the chosen startup disk, and Apple removes a forgotten one only with proof of purchase (<a href="https://support.apple.com/en-us/102384">Apple: Set a firmware password on your Mac</a>).</li>
 <li>Ask the seller to follow Apple's steps for preparing a Mac for sale, including signing out and erasing it (<a href="https://support.apple.com/en-us/102773">Apple: What to do before you sell your Mac</a>). Apple's Activation Lock applies to Macs with Apple silicon or the T2 chip (<a href="https://support.apple.com/en-us/102541">Apple: Activation Lock for Mac</a>).</li>
@@ -147,7 +149,8 @@ dict(slug="best-under-300",title="Best used laptops for Omarchy under $300",
 <h3>Reading these reports</h3><ul>
 <li>A $300 budget is a shopping constraint, not a compatibility rating. Confirm the current price, the exact model, RAM, storage and battery wear on the listing.</li>
 <li>Most of these pages still mark Wi-Fi, suspend, camera, audio, display or battery as unknown. Unknown means nobody has reported it yet.</li>
-<li>Business laptops sometimes arrive with a BIOS password. Ask the seller.</li></ul>
+<li>Business laptops sometimes arrive with a BIOS password. Ask the seller.</li>
+<li>If the used laptop is still on Windows 10, see {G("windows-10-to-omarchy","Reviving Windows 10 Laptops with Omarchy")}.</li></ul>
 {buys(["lenovo-thinkpad-t480","lenovo-thinkpad-t490s","lenovo-thinkpad-t14s-gen-3","lenovo-thinkpad-t14-gen-2-intel","lenovo-thinkpad-t470s","lenovo-thinkpad-t450","lenovo-thinkpad-t420","lenovo-thinkpad-x13","lenovo-thinkpad-x1-carbon","lenovo-thinkpad-e14","lenovo-thinkpad-p14s","dell-latitude-7440","dell-latitude-5285","dell-latitude-7350-detachable","hp-elitebook-840","hp-elitebook-830","hp-elitebook-860-850","macbook-pro-2015","macbook-pro-2016-touch-bar","macbook-pro-2019-intel","macbook-pro-13-2020-intel"],"These links cover the used ThinkPads, Latitudes, EliteBooks and Intel MacBook Pros discussed above. The experimental ThinkPad X200 is left out.")}"""),
 dict(slug="thinkpad-vs-latitude-vs-elitebook",title="ThinkPad vs Dell Latitude vs HP EliteBook for Omarchy",
  desc="Owner reports comparing ThinkPad, Dell Latitude and HP EliteBook models already on the list, with sources, caveats and buy links.",
@@ -169,7 +172,8 @@ dict(slug="thinkpad-vs-latitude-vs-elitebook",title="ThinkPad vs Dell Latitude v
 <li>If you want the largest set of owner reports, ThinkPads currently have more pages and more repeat owners, especially the X13, X1 Carbon and T480.</li>
 <li>If you already have a used 840, 830, 860/850, 7440 or 5285, owners have those running; read the caveats on that exact page.</li>
 <li>Fingerprint, Bluetooth, wake-from-sleep and external displays are the parts most often called out as needing a fix. Many other parts are still unknown.</li>
-<li>Confirm generation and CPU. A T14 and a T14s are different; EliteBook fingerprint hardware changes by generation; Latitude 7350 Detachable is a tablet, not a clamshell 7440.</li></ul>
+<li>Confirm generation and CPU. A T14 and a T14s are different; EliteBook fingerprint hardware changes by generation; Latitude 7350 Detachable is a tablet, not a clamshell 7440.</li>
+<li>If the business laptop is still on Windows 10, see {G("windows-10-to-omarchy","Reviving Windows 10 Laptops with Omarchy")}. For Framework models and the upgrade-related notes owners actually reported, see {G("repairable-linux-laptops","Repairable &amp; Upgradeable Laptops for Omarchy")}.</li></ul>
 {buys(["lenovo-thinkpad-t480","lenovo-thinkpad-t490s","lenovo-thinkpad-t14s-gen-3","lenovo-thinkpad-t14-gen-2-intel","lenovo-thinkpad-t470s","lenovo-thinkpad-t450","lenovo-thinkpad-t420","lenovo-thinkpad-x13","lenovo-thinkpad-x1-carbon","lenovo-thinkpad-e14","lenovo-thinkpad-p14s","lenovo-thinkpad-p1-gen-7","dell-latitude-7440","dell-latitude-5285","dell-latitude-7350-detachable","hp-elitebook-840","hp-elitebook-830","hp-elitebook-860-850"],"These links cover the ThinkPad, Latitude and EliteBook models in this comparison that are not marked experimental. The ThinkPad X200 is left out.")}"""),
 dict(slug="apple-silicon-macbooks",title="Apple Silicon MacBooks on Omarchy",
  desc="Owner reports of Omarchy on the M1 MacBook Air, M1 MacBook Pro and M3 MacBook Air, including current Works / minor-fix status from those pages.",
@@ -192,4 +196,86 @@ dict(slug="apple-silicon-macbooks",title="Apple Silicon MacBooks on Omarchy",
 <li>Intel MacBook Pros are a separate path: see {G("intel-macbooks","Old Intel MacBooks on Omarchy")}.</li>
 <li>Ask whether Activation Lock is off before buying a used Apple silicon Mac (<a href="https://support.apple.com/en-us/102541">Apple: Activation Lock for Mac</a>).</li></ul>
 {buys(["macbook-air-m1-2020","macbook-pro-m1-2020","macbook-air-m3"],"These links cover the three Apple silicon MacBooks that currently have owner reports on this list.")}"""),
+dict(slug="windows-10-to-omarchy",title="Reviving Windows 10 Laptops with Omarchy",
+ desc="Owner reports of Omarchy on older ThinkPads, Dell Latitudes, HP EliteBooks and Intel MacBooks already on this list, for buyers whose Windows 10 machine is the laptop they still have.",
+ related=["lenovo-thinkpad-","dell-latitude-","hp-elitebook-","macbook-pro-2015","macbook-pro-2016-touch-bar","macbook-pro-2019-intel","macbook-pro-13-2020-intel","surface-laptop-1st-gen"],
+ body=f"""<h2>Reviving Windows 10 Laptops with Omarchy</h2>{NOTE}
+<p>This guide is for buyers who still have an older ThinkPad, Dell Latitude, HP EliteBook, or Intel MacBook. It only uses models already on this list. We do not say a machine cannot run Windows 11 unless an owner said so. Two owner reports on this site mention a Windows limit: a Latitude 5285 whose Windows updates stalled on Windows 10, and a Surface Laptop (1st Gen) that the owner says does not support Windows 11. Other pages describe older or used machines that owners already run on Omarchy.</p>
+<h3>Owner reports that mention a Windows limit</h3>
+<table><tr><th>Model</th><th>Overall</th><th>What the owner said</th><th>Still unreported</th></tr>
+<tr><td>{L("dell-latitude-5285","Dell Latitude 5285 (2017)")}</td><td>Works (few details)</td><td>Old i5-7300U / 8 GB machine. "Windows refused to update past Win10 and just stalled on updates." Install took about 8 minutes; "runs pretty snappy" ({X("https://x.com/iliaa/status/2130445821556449405")}).</td><td>Wi-Fi, suspend, camera, audio, display, touchscreen, pen, battery</td></tr>
+<tr><td>{L("surface-laptop-1st-gen","Surface Laptop (1st Gen)")}</td><td>Works</td><td>Still using the first-generation Surface Laptop; it now runs Omarchy because the machine doesn't support Windows 11 ({X("https://x.com/ThrowATwit/status/2115160421242196136")}). This is a Surface, not one of the four families above; it is listed because the owner named the Windows 11 limit.</td><td>CPU variant and all itemized components</td></tr></table>
+<p>See also {G("surface","Microsoft Surface on Omarchy")} for the other Surface reports.</p>
+<h3>Older ThinkPads owners already run</h3>
+<table><tr><th>Model</th><th>Overall</th><th>What owners said</th><th>Caveats from owner reports</th></tr>
+<tr><td>{L("lenovo-thinkpad-t420","T420")}</td><td>Works</td><td>Owner is learning Omarchy on it; even the fingerprint reader works ({X("https://x.com/MichaelDag/status/2132542177138143657")}).</td><td>Wi-Fi, suspend, camera, audio, display and battery unreported.</td></tr>
+<tr><td>{L("lenovo-thinkpad-t450","T450")}</td><td>Works</td><td>"Everything works out of the box" ({X("https://www.reddit.com/r/omarchy/comments/1o66zj1/hardware_suggestions_for_omarchy/")}).</td><td>Single tester; nothing itemized.</td></tr>
+<tr><td>{L("lenovo-thinkpad-t470s","T470s")}</td><td>Works (few details)</td><td>Old 16 GB / 1 TB machine pulled out of a drawer; now a travel laptop for building applications ({X("https://x.com/Survis_com/status/2115987058741166535")}).</td><td>No hardware details reported.</td></tr>
+<tr><td>{L("lenovo-thinkpad-t480","T480 (2018)")}</td><td>Works (minor fix)</td><td>Three owners. One asks who has a better Omarchy laptop. Another uses it as a home server.</td><td>Dual batteries showed as one until the battery panel was rewritten. Wi-Fi, suspend, camera, audio and display unreported.</td></tr>
+<tr><td>{L("lenovo-thinkpad-t490s","T490s")}</td><td>Works</td><td>i7-8665U, 32 GB; bought used for $150 (owner's price, Oct 2026). "Omarchy runs great" ({X("https://x.com/doomcheeks666/status/2114819445843771736")}).</td><td>Owner says the feel is worse than a MacBook and it is not modular. Components not itemized.</td></tr>
+<tr><td>{L("lenovo-thinkpad-x1-carbon","X1 Carbon")}</td><td>Works (fingerprint varies)</td><td>Seven owners, Gen 3 through Gen 13 Aura. A Gen 3 owner says the 11-year-old machine has never felt so good. A 2021 model with 32 GB and an i7 had sat unused because Windows got slow; the owner says it feels like new after Omarchy.</td><td>Fingerprint failed for a Gen 3 owner; a 2021 model needed <code>omarchy update</code> after a fingerprint setup error. Generations differ.</td></tr>
+<tr><td>{L("lenovo-thinkpad-x13","X13")}</td><td>Works</td><td>Several Gen 1 owners. One 2020 Gen 1 Intel owner praises battery life, quiet fans and keyboard. Refurbished first-generation units are described as going for a few hundred dollars.</td><td>One Gen 1 AMD owner on Omarchy 3 said forced high-performance mode overheated the machine until noticed. Wi-Fi, suspend, webcam, audio and external displays unreported.</td></tr>
+<tr><td>{L("lenovo-thinkpad-t14-gen-2-intel","T14 Gen 2 (Intel)")}</td><td>Works</td><td>"A dream laptop"; "great little workhorses" ({X("https://x.com/maietta/status/2114089169165455740")}).</td><td>Screen hard to see in bright outdoor light, a panel limitation. Components not itemized.</td></tr>
+<tr><td>{L("lenovo-thinkpad-e14","E14")}</td><td>Works (fingerprint varies by sensor)</td><td>Gen 6 owners: "works great" / "works very good." Gen 3 install took 31 seconds.</td><td>Fingerprint support varies by sensor. An open report says the ELAN reader in some Gen 3/4 machines enrolls and then never matches with the stock driver.</td></tr>
+<tr><td>{L("lenovo-thinkpad-p14s","P14s")}</td><td>Works (wake quirk)</td><td>Several owners. One uses a Gen 2 full time with external displays.</td><td>Gen 2 owner listed unpredictable wake-up. Wi-Fi, camera and audio unreported.</td></tr>
+<tr><td>{L("lenovo-thinkpad-x200","X200 (2008)")}</td><td>Experimental</td><td>A pre-release Omarchy build installed in 2m 32s on Core 2 Duo hardware ({X("https://x.com/jonnyheggheim/status/2115482194097414165")}).</td><td>Install report, not a daily-use report. Left out of the buy links.</td></tr></table>
+<p>Newer ThinkPads on the list, including the {L("lenovo-thinkpad-t14s-gen-3","T14s Gen 3")} and {L("lenovo-thinkpad-p1-gen-7","P1 Gen 7")}, have owner reports too. This section stays with the older machines owners described as old, used, or pulled out of a drawer. Longer notes: {G("used-thinkpads","Used ThinkPads on Omarchy")}.</p>
+<h3>Dell Latitudes owners already run</h3>
+<table><tr><th>Model</th><th>Overall</th><th>What owners said</th><th>Caveats from owner reports</th></tr>
+<tr><td>{L("dell-latitude-5285","Latitude 5285 (2017)")}</td><td>Works (few details)</td><td>Windows updates stalled on Windows 10; Omarchy install took about 8 minutes; "runs pretty snappy."</td><td>No specific hardware reported, including the touchscreen and pen.</td></tr>
+<tr><td>{L("dell-latitude-7440","Latitude 7440 (2023)")}</td><td>Works (Bluetooth quirk)</td><td>Install was "really smooth"; later called "smooth as butter" on the Latitude set up for the owner's dad.</td><td>On Omarchy 4.0.0-1 with Intel AX211, turning Bluetooth off from the panel removed the radio until suspend/resume or reboot. No owner said this 2023 model cannot run Windows 11.</td></tr>
+<tr><td>{L("dell-latitude-7350-detachable","Latitude 7350 Detachable")}</td><td>Works (needs fixes)</td><td>Owner published the fixes he needed.</td><td>Sound needed several fixes; cameras not exposed through PipeWire; Chromium display artifacts unresolved. More of a tinkerer's machine.</td></tr></table>
+<h3>HP EliteBooks owners already run</h3>
+<table><tr><th>Model</th><th>Overall</th><th>What owners said</th><th>Caveats from owner reports</th></tr>
+<tr><td>{L("hp-elitebook-840","EliteBook 840")}</td><td>Works (fingerprint varies by generation)</td><td>Described as a common cheap used laptop. G3 from 2016 installed in 5m 27s. G4 owner on Omarchy 4: feels 3 to 4 times faster than Windows 11, no fan noise. G7 owner: Windows 11 felt a bit sluggish; after Omarchy it is very fast. G8 owner reused RAM and SSD from an old Dell.</td><td>Fingerprint support differs by generation. G4 owner built a third-party fan-control add-on. Wi-Fi, suspend, webcam, audio, display and battery unreported.</td></tr>
+<tr><td>{L("hp-elitebook-830","EliteBook 830")}</td><td>Works (fingerprint fix on G8)</td><td>Described as a common refurbished business laptop. G6 owner (8th-gen i5, 16 GB): battery died in about an hour on Windows, then "goes for hours" on Omarchy.</td><td>G8 fingerprint needed about an hour of AI-assisted work. x360 830 G10 owner: external monitor loses signal after idle or USB-C replug.</td></tr>
+<tr><td>{L("hp-elitebook-860-850","EliteBook 860 G9 and 850")}</td><td>Works</td><td>Used 860 G9: Wi-Fi and other drivers worked out of the box; Omarchy 4 install under two minutes. 850 owner prefers the wider screen for tiling.</td><td>860 G9 owner spent longer in the BIOS turning off Secure Boot than installing. No owner said these models cannot run Windows 11.</td></tr></table>
+<p>Side-by-side notes: {G("thinkpad-vs-latitude-vs-elitebook","ThinkPad vs Dell Latitude vs HP EliteBook for Omarchy")}.</p>
+<h3>Older Intel MacBooks owners already run</h3>
+<table><tr><th>Model</th><th>Overall</th><th>What owners said</th><th>Caveats from owner reports</th></tr>
+<tr><td>{L("macbook-pro-2015","MacBook Pro (2015, Intel)")}</td><td>Works</td><td>Two owners: "works like I bought the laptop yesterday" and "works great."</td><td>Neither itemized components. Screen size stated only by one owner (13-inch).</td></tr>
+<tr><td>{L("macbook-pro-2016-touch-bar","MacBook Pro 15\" Touch Bar (2016)")}</td><td>Works (minor fix)</td><td>Owner said the old 15-inch Touch Bar machine was "dead for macOS by now." Up and running in about five minutes.</td><td>Sound needed a T1 firmware piece and the speaker channel enabled. Owner warns they skipped keeping Apple's EFI partition.</td></tr>
+<tr><td>{L("macbook-pro-2019-intel","MacBook Pro (2019, Intel T2)")}</td><td>Works (minor fixes)</td><td>Eight owners. A 16-inch owner: "Extremely smooth and it runs faster than ever."</td><td>Several owners had to install or enable the Apple Wi-Fi driver manually. One owner reports 2–3 hours of real-world battery even with a new battery. Touch ID not supported yet on the 13-inch 2018/2019 model.</td></tr>
+<tr><td>{L("macbook-pro-13-2020-intel","MacBook Pro 13\" (2020, Intel)")}</td><td>Works (minor fix)</td><td>Installed on the owner's son's MacBookPro16,2.</td><td>T2 Wi-Fi driver had to be installed from the terminal. Other components unreported.</td></tr></table>
+<p>Longer notes: {G("intel-macbooks","Old Intel MacBooks on Omarchy")}. Apple silicon Macs are a separate guide: {G("apple-silicon-macbooks","Apple Silicon MacBooks on Omarchy")}.</p>
+<h3>Reading these reports</h3><ul>
+<li>Confirm the exact model, generation and CPU on the listing. A Windows 10 starting point does not change the compatibility status on the model page.</li>
+<li>Only the Latitude 5285 and Surface Laptop (1st Gen) owners on this list described a Windows update or Windows 11 limit. Other rows are older or used machines that owners already run on Omarchy.</li>
+<li>Most of these pages still mark Wi-Fi, suspend, camera, audio, display or battery as unknown. Unknown means nobody has reported it yet.</li>
+<li>Business laptops sometimes arrive with a BIOS password. Ask the seller.</li>
+<li>If you care about modular or upgradeable hardware, see {G("repairable-linux-laptops","Repairable &amp; Upgradeable Laptops for Omarchy")}.</li></ul>
+{buys(["lenovo-thinkpad-t420","lenovo-thinkpad-t450","lenovo-thinkpad-t470s","lenovo-thinkpad-t480","lenovo-thinkpad-t490s","lenovo-thinkpad-x1-carbon","lenovo-thinkpad-x13","lenovo-thinkpad-t14-gen-2-intel","lenovo-thinkpad-e14","lenovo-thinkpad-p14s","dell-latitude-5285","dell-latitude-7440","dell-latitude-7350-detachable","hp-elitebook-840","hp-elitebook-830","hp-elitebook-860-850","macbook-pro-2015","macbook-pro-2016-touch-bar","macbook-pro-2019-intel","macbook-pro-13-2020-intel","surface-laptop-1st-gen"],"These links cover the ThinkPads, Latitudes, EliteBooks, Intel MacBook Pros and the Surface Laptop (1st Gen) discussed above. The experimental ThinkPad X200 is left out.")}"""),
+dict(slug="repairable-linux-laptops",title="Repairable & Upgradeable Laptops for Omarchy",
+ desc="Framework Laptop 13 (AMD) and Framework Laptop 12 owner reports, plus the few upgrade-related notes owners left on ThinkPad, EliteBook and Yoga pages already on this list.",
+ related=["framework-13-amd","framework-laptop-12","hp-elitebook-840","lenovo-thinkpad-t480","lenovo-thinkpad-t490s","lenovo-yoga"],
+ body=f"""<h2>Repairable &amp; Upgradeable Laptops for Omarchy</h2>{NOTE}
+<p>Owner reports on this site rarely say whether RAM, storage or a battery can be replaced. No report here says a business laptop has socketed RAM. This guide lists the Framework models already on the list, then only the upgrade-related facts owners actually wrote down. Confirm parts on the listing before you buy.</p>
+<h3>Framework models on the list</h3>
+<table><tr><th>Model</th><th>Overall</th><th>Reports</th><th>What owners said</th><th>Caveats from owner reports</th></tr>
+<tr><td>{L("framework-13-amd","Framework Laptop 13 (AMD)")}</td><td>Works</td><td>2</td><td>One owner: works great; only personal-preference configuration was needed ({X("https://www.reddit.com/r/omarchy/comments/1qxj4fo/linux_laptop_omarchy_suggestions/","source")}). Another, on a Ryzen 5 7640U model with an older battery, reports about six hours of battery life ({X("https://x.com/ItsCynnamoroll/status/2113832857722642495")}).</td><td>Wi-Fi, suspend, camera, audio and display unreported. These reports do not itemize which parts can be swapped.</td></tr>
+<tr><td>{L("framework-laptop-12","Framework Laptop 12 (13th Gen Intel)")}</td><td>Works (touchpad quirk)</td><td>several</td><td>Owners of 13th Gen Intel models (i3-1315U, i5-1334U) like it. One reports about 0.4–0.6% standby drain per hour. Another installed it in August 2026 and was still using it in mid November.</td><td>Touchpad can stop working after resume or hibernation until reboot or a driver re-bind. Omarchy itself does not auto-rotate the screen; owners use third-party add-ons. Wi-Fi, webcam and speakers unreported. Nobody here reports on a newer board.</td></tr></table>
+<h3>Upgrade-related notes owners left on other pages</h3>
+<table><tr><th>Model</th><th>What owners reported</th><th>What that does not say</th></tr>
+<tr><td>{L("hp-elitebook-840","HP EliteBook 840")}</td><td>An 840 G8 owner moved the same Omarchy install onto the machine along with 32 GB of RAM and the SSD from an old Dell ({X("https://x.com/mewset/status/2121950791389036821")}).</td><td>The owner did not describe sockets, slots, or a repair guide. Other 840 generations on that page have no similar note.</td></tr>
+<tr><td>{L("lenovo-thinkpad-t480","ThinkPad T480 (2018)")}</td><td>One owner says the T480 has two batteries. Omarchy showed only one until the battery panel was rewritten ({X("https://x.com/Ruth_Kant_/status/2116582360812867659")}).</td><td>The report is about the battery panel, not about replacing RAM or storage.</td></tr>
+<tr><td>{L("lenovo-yoga","Lenovo Yoga")}</td><td>A Yoga 2 Pro owner replaced a dead battery, then ran Omarchy ({X("https://x.com/ShinghiD/status/2120681070291292392")}).</td><td>The Yoga page is a family page covering several models. The battery note is for that Yoga 2 Pro report only.</td></tr>
+<tr><td>{L("lenovo-thinkpad-t490s","ThinkPad T490s")}</td><td>The owner named 32 GB RAM and a 512 GB NVMe SSD, and wrote "It is not modular" ({X("https://x.com/doomcheeks666/status/2114819445843771736")}).</td><td>That is the only modularity comment on the list. It describes this T490s, not every ThinkPad.</td></tr></table>
+<h3>Business laptops whose owners named RAM or storage</h3>
+<p>These owners named memory or storage figures. They did not say those parts can be upgraded. Treat the numbers as the configuration they reported, not as a repair rating.</p>
+<table><tr><th>Model</th><th>Owner-stated configuration</th><th>Overall</th></tr>
+<tr><td>{L("lenovo-thinkpad-t490s","ThinkPad T490s")}</td><td>i7-8665U, 32 GB RAM, 512 GB NVMe; bought used for $150</td><td>Works</td></tr>
+<tr><td>{L("lenovo-thinkpad-t470s","ThinkPad T470s")}</td><td>16 GB RAM, 1 TB storage</td><td>Works (few details)</td></tr>
+<tr><td>{L("lenovo-thinkpad-x13","ThinkPad X13")}</td><td>One Gen 1 Intel owner: i5, 16 GB. One Gen 1 AMD owner: 8 GB. One Gen 6 AMD owner: 32 GB.</td><td>Works</td></tr>
+<tr><td>{L("lenovo-thinkpad-x1-carbon","ThinkPad X1 Carbon")}</td><td>One Gen 10 owner: 32 GB RAM, about $300. One 2021 owner: 32 GB and an i7.</td><td>Works (fingerprint varies)</td></tr>
+<tr><td>{L("hp-elitebook-840","EliteBook 840")}</td><td>One G7 owner: 10th-gen i7, 32 GB RAM. One G8 owner reused 32 GB RAM and an SSD from an old Dell.</td><td>Works (fingerprint varies by generation)</td></tr>
+<tr><td>{L("hp-elitebook-830","EliteBook 830")}</td><td>One G6 owner: 8th-gen Core i5, 16 GB RAM</td><td>Works (fingerprint fix on G8)</td></tr>
+<tr><td>{L("dell-latitude-5285","Latitude 5285 (2017)")}</td><td>i5-7300U, 8 GB RAM</td><td>Works (few details)</td></tr></table>
+<p>The {L("lenovo-thinkpad-x200","ThinkPad X200")} owner named 6 GB RAM and a 128 GB SSD on 2008 hardware. That page is experimental and is not linked for buying here.</p>
+<h3>Reading these reports</h3><ul>
+<li>Framework Laptop 13 (AMD) and Framework Laptop 12 are the Framework models on this list. Their owner reports cover Omarchy compatibility, not a parts catalog.</li>
+<li>When a page omits RAM slots, storage bays or a replaceable battery, that part is still unreported.</li>
+<li>The T490s owner is the only person on this list who commented on modularity, and they said that machine is not modular.</li>
+<li>Most of these pages still mark Wi-Fi, suspend, camera, audio, display or battery as unknown.</li>
+<li>For older Windows 10 machines, see {G("windows-10-to-omarchy","Reviving Windows 10 Laptops with Omarchy")}. For used ThinkPads, see {G("used-thinkpads","Used ThinkPads on Omarchy")}.</li></ul>
+{buys(["framework-13-amd","framework-laptop-12","hp-elitebook-840","lenovo-thinkpad-t480","lenovo-yoga","lenovo-thinkpad-t490s","lenovo-thinkpad-t470s","lenovo-thinkpad-x13","lenovo-thinkpad-x1-carbon","hp-elitebook-830","dell-latitude-5285"],"These links cover the Framework models and the business laptops whose owners named RAM, storage, a battery swap, dual batteries, or modularity. The experimental ThinkPad X200 is left out.")}"""),
 ]
