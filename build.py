@@ -505,6 +505,11 @@ dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel,
   summary="One owner on X reports Omarchy on a 2021 Dell G15 5510 runs better than anything they have had on it so far, including Windows 11, openSUSE and Pop!_OS. The report does not cover Wi-Fi, suspend, camera, audio, display or battery life, so those stay unknown.",
   reports=[("@jtrag on X, 2026-12-26","https://x.com/jtrag/status/2136860850078314857",
    "\u201c2021 Dell G15 5510 and it runs better than anything I've had on it so far, including Windows 11, openSUSE, and Pop OS. So much fun too! Omarchy is great!\u201d (reply to @OmarchyUpdates asking what people run Omarchy on)")]),
+ dict(slug="dell-latitude-5320",name="Dell Latitude 5320 (touchscreen, Core i7 11th gen)",distro="Omarchy",overall="Works",
+  wifi=U,suspend=U,camera=U,audio=U,display=U,battery=U,
+  summary="One owner on X reports running Omarchy on a Dell Latitude 5320 touchscreen with a Core i7 (11th gen), 32 GB RAM and a 256 GB SSD. They call it a fancy little beast and say Omarchy made it look and feel like the best version of Windows XP, and that it even runs Windows and Android apps via WINE and Waydroid. They don't mention any issues. They also don't report on Wi-Fi, suspend, the camera, audio, the display or touchscreen behavior, or battery life, so those stay unknown.",
+  reports=[("The Thrifty Dev (@TheThriftyDev) on X, 2026-12-27","https://x.com/TheThriftyDev/status/2137116391413027002",
+   "\u201cI'm running Omarchy on a Dell Latitude 5320, touchscreen, Core i7 (11th gen), 32 GB RAM, 256 GB SSD. Fancy little beast, honestly. Legit made it look and feel like the best version of Windows: XP, and it even runs Windows and Android apps via WINE and Waydroid.\u201d (reply to @OmarchyUpdates asking what people run Omarchy on)")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}

@@ -316,5 +316,11 @@
   "label": "Search used Dell G15 5510 listings on eBay",
   "amazon_url": "https://www.amazon.com/s?k=Dell%20G15%205510&tag=wellwaterdeco-20",
   "amazon_label": "Search Dell G15 5510 listings on Amazon"
+ },
+ "dell-latitude-5320": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=dell+latitude+5320&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=delllatitude5320&toolid=10001&mkevt=1",
+  "label": "Search used Dell Latitude 5320 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Dell+Latitude+5320&tag=wellwaterdeco-20",
+  "amazon_label": "Search Dell Latitude 5320 listings on Amazon"
  }
 }
