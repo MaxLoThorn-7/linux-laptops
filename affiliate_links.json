@@ -322,5 +322,11 @@
   "label": "Search used Dell Latitude 5320 listings on eBay",
   "amazon_url": "https://www.amazon.com/s?k=Dell+Latitude+5320&tag=wellwaterdeco-20",
   "amazon_label": "Search Dell Latitude 5320 listings on Amazon"
+ },
+ "macbook-pro-m5": {
+  "url": "https://www.ebay.com/sch/i.html?_nkw=apple+macbook+pro+m5&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339243399&customid=macbookprom5&toolid=10001&mkevt=1",
+  "label": "Search used Apple MacBook Pro M5 listings on eBay",
+  "amazon_url": "https://www.amazon.com/s?k=Apple+MacBook+Pro+M5&tag=wellwaterdeco-20",
+  "amazon_label": "Search Apple MacBook Pro M5 listings on Amazon"
  }
 }

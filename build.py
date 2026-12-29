@@ -510,6 +510,13 @@ dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel,
   summary="One owner on X reports running Omarchy on a Dell Latitude 5320 touchscreen with a Core i7 (11th gen), 32 GB RAM and a 256 GB SSD. They call it a fancy little beast and say Omarchy made it look and feel like the best version of Windows XP, and that it even runs Windows and Android apps via WINE and Waydroid. They don't mention any issues. They also don't report on Wi-Fi, suspend, the camera, audio, the display or touchscreen behavior, or battery life, so those stay unknown.",
   reports=[("The Thrifty Dev (@TheThriftyDev) on X, 2026-12-27","https://x.com/TheThriftyDev/status/2137116391413027002",
    "\u201cI'm running Omarchy on a Dell Latitude 5320, touchscreen, Core i7 (11th gen), 32 GB RAM, 256 GB SSD. Fancy little beast, honestly. Legit made it look and feel like the best version of Windows: XP, and it even runs Windows and Android apps via WINE and Waydroid.\u201d (reply to @OmarchyUpdates asking what people run Omarchy on)")]),
+ dict(slug="macbook-pro-m5",name="Apple MacBook Pro (M5 / M5 Max)",distro="Omarchy (native Apple Silicon; one owner used the Aurora Omarchy installer)",overall="Works (few details)",
+  wifi=U,suspend=U,camera=U,audio=U,display=U,battery=U,
+  summary="Two owners posted on X in late December 2026 that they run Omarchy on M5-generation MacBook Pros. One, on an M5 Max model, says it \u201cabsolutely shreds\u201d; the other says it is stable after using the Aurora Omarchy installer. Neither gave component-level details, so Wi-Fi, sleep, camera, audio, display and battery remain unknown.",
+  reports=[("@billhueyNBA on X, 2026-12-28","https://x.com/billhueyNBA/status/2137442784886002005",
+   "\u201cI just got a M5 Max MacBook Pro running Omarchy and it absolutely shreds\u201d"),
+   ("@Androthon on X, 2026-12-28","https://x.com/Androthon/status/2137615569989865532",
+   "\u201cIt's stable. I runned the Aurora Omarchy installer on my MBP M5.\u201d")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
