@@ -517,6 +517,11 @@ dict(slug="macbook-pro-13-2020-intel",name="Apple MacBook Pro 13\" (2020, Intel,
    "\u201cI just got a M5 Max MacBook Pro running Omarchy and it absolutely shreds\u201d"),
    ("@Androthon on X, 2026-12-28","https://x.com/Androthon/status/2137615569989865532",
    "\u201cIt's stable. I runned the Aurora Omarchy installer on my MBP M5.\u201d")]),
+ dict(slug="macbook-air-m4",name="Apple MacBook Air (M4)",distro="Omarchy (native Apple Silicon support)",overall="Works (Touch ID not working)",
+  wifi=U,suspend=U,camera=U,audio="External audio works (owner report)",display="External monitor works out of the box over USB-C to HDMI, but 4K limited to 30 Hz",battery=U,
+  summary="One owner on X is trying Omarchy on an M4 MacBook Air and says everything but Touch ID works well so far, so these are early impressions. They were able to connect external video and audio, and their monitor worked out of the box on a USB-C HDMI connection; the only downside they report is that 4K is only supported up to 30 Hz. Touch ID (fingerprint) does not work. Wi-Fi, sleep, webcam, speakers and battery life were not reported and are unknown.",
+  reports=[("@chrsloggins on X, 2027-01-01","https://x.com/chrsloggins/status/2139074637719912768",
+   "\u201cI\u2019m trying @omarchy on my M4 MacBook Air. Everything but Touch ID works well so far. I even was able to connect external video and audio. My monitor even worked out of the box on a USB-C HDMI connection. The only downside is 4k is only supported up to 30Hz. I wrote a full report if anyone on the team is interested.\u201d")]),
 ]
 COLS=[("wifi","Wi-Fi"),("suspend","Suspend"),("camera","Camera"),("audio","Audio"),("display","Display"),("battery","Battery")]
 CSS="""*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
